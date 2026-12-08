@@ -12,9 +12,6 @@
 data-cache*
 data-cache/
 
-# Package targets
-_targets/
-
 # Package csasdown
 _book
 tmp*
@@ -30,6 +27,7 @@ gfcommercial.Rmd
 gfcommercial.tex
 
 # Latex and Miscellaneous
+*.csl
 *.aux
 *.jpg
 *.html
