@@ -59,8 +59,8 @@ un-comment out the corresponding code in `report/make.R`.
 A Word Document of the report will be saved to the `report/report-rmd-YEAR/_book/`
 sub-folder.
 
-* If there are any issues or a desire to recreate the original report the old
-R files and old make.R file are saved in `report/report-rmd-2025` (though the 
+\* If there are any issues or a desire to recreate the original report, the old
+R/ folder and old make.R file are saved in `report/report-rmd-2025` (though the 
 file paths will be incorrect).
 
 
