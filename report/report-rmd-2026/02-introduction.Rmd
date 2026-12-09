@@ -1,0 +1,15 @@
+# Introduction {#sec:introduction}
+
+Introduction goes here.
+
+```{r management-map, echo = FALSE, fig.align='center', fig.cap="Map of PMFC areas 5AB (Queen Charlotte Sound), 5CD (Hecate Strait), 5E (West Coast Haida Gwaii), 3CD (West Coast Vancouver Island), and 4B (Strait of Georgia). These are close, but not identical, to similarly named Groundfish Management Unit areas. Areas 3AB and 4A are outside of Canadian waters.", out.width="5.2in", fig.pos="h"}
+knitr::include_graphics(here::here("report/maps/3CD5ABCDE.png"), dpi = NA)
+```
+
+Might not need this next figure, but I've included it in case the introduction mentions Area 4B vs Straight of Georgia.
+
+```{r minor-area-map, echo = FALSE, fig.align='center', fig.cap="Map of Minor Areas 12 (Queen Charlotte Strait) and 20 (Juan de Fuca Strait) within PMFC Area 4B. Some species were either not found or had fishing closures in the Strait of Georgia (dark grey region), but had a small amount of catch or specimens collected in Area 4B. In these cases, the catch or specimens usually came from Minor Areas 12 and 20.", out.width="5.2in", fig.pos="h"}
+knitr::include_graphics(here::here("report/maps/minor_areas_12_20.png"), dpi = NA)
+```
+
+\newpage

@@ -1,0 +1,10 @@
+# Discussion {#sec:discussion}
+
+Discussion goes here.
+
+# Acknowledgments {#sec:acknowledgments}
+
+Acknowledgements go here.
+
+\newpage
+

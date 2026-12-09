@@ -1,0 +1,10 @@
+book_filename: "techreport"
+rmd_files: ["index.Rmd",
+            "01-common-name-index.Rmd",
+            "02-introduction.Rmd",
+            "03-plot-descriptions.Rmd",
+            "04-plots-intro.Rmd",
+            "05-plot-pages.Rmd",
+            "06-discussion.Rmd",
+            "07-bibliography.Rmd"]
+delete_merged_file: true

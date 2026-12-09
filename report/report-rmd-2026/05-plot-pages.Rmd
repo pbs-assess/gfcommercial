@@ -1,0 +1,736 @@
+<!-- This page has been automatically generated: do not edit by hand -->
+
+\newpage
+
+## Pacific Spiny Dogfish `r run_bookmark("pacific-spiny-dogfish", ftext(""))`
+
+*Squalus suckleyi* (44)  
+Order: Squaliformes, Family: Squalidae, 
+[FishBase](http://www.fishbase.org/summary/Squalus-suckleyi), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=299224)
+\
+Last Research Document: @galluci2011dogfish
+\
+Last Science Advisory Report: @dfo2010dogfish
+\
+COSEWIC Status Report: @cosewic2011dogfish
+\
+COSEWIC Status: Special Concern
+
+
+```{r pacific-spiny-dogfish-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/pacific-spiny-dogfish-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r pacific-spiny-dogfish-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/pacific-spiny-dogfish-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Big Skate `r run_bookmark("big-skate", ftext(""))`
+
+*Beringraja binoculata* (56)  
+Order: Rajiformes, Family: Rajidae, 
+[FishBase](http://www.fishbase.org/summary/Beringraja-binoculata), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=1021330)
+\
+Last Research Document: @king2015biglongnoseskate
+\
+Last Science Advisory Report: @dfo2014biglongnoseskate
+\
+COSEWIC Status Report: @cosewic2007annualrep
+
+
+```{r big-skate-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/big-skate-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r big-skate-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/big-skate-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Longnose Skate `r run_bookmark("longnose-skate", ftext(""))`
+
+*Raja rhina* (59)  
+Order: Rajiformes, Family: Rajidae, 
+[FishBase](http://www.fishbase.org/summary/Raja-rhina), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=271581)
+\
+Last Research Document: @king2015biglongnoseskate
+\
+Last Science Advisory Report: @dfo2014biglongnoseskate
+\
+COSEWIC Status Report: @cosewic2007annualrep
+\
+COSEWIC Status: Not at Risk
+
+
+```{r longnose-skate-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/longnose-skate-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r longnose-skate-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/longnose-skate-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Pacific Cod `r run_bookmark("pacific-cod", ftext(""))`
+
+*Gadus macrocephalus* (222)  
+Order: Gadiformes, Family: Gadidae, 
+[FishBase](http://www.fishbase.org/summary/Gadus-macrocephalus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=254538)
+\
+Last Research Document: @forrest2020pcod
+\
+Last Science Advisory Report: @dfo2019pcod3cd5abcd
+\
+Last Science Response: @dfo2021pcod, @dfo2024pcodWCVI
+
+
+```{r pacific-cod-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/pacific-cod-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r pacific-cod-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/pacific-cod-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Pacific Hake `r run_bookmark("pacific-hake", ftext(""))`
+
+*Merluccius productus* (225)  
+Order: Gadiformes, Family: Merlucciidae, 
+[FishBase](http://www.fishbase.org/summary/Merluccius-productus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=272458)
+\
+Last joint Canada-US stock assessment: @johnson2025hake
+
+
+```{r pacific-hake-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/pacific-hake-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r pacific-hake-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/pacific-hake-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Walleye Pollock `r run_bookmark("walleye-pollock", ftext(""))`
+
+*Gadus chalcogrammus* (228)  
+Order: Gadiformes, Family: Gadidae, 
+[FishBase](http://www.fishbase.org/summary/Gadus-chalcogrammus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=300735)
+\
+Last Research Document: @starr2021pollock
+\
+Last Science Advisory Report: @dfo2018pollock
+
+
+```{r walleye-pollock-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/walleye-pollock-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r walleye-pollock-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/walleye-pollock-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Rougheye/Blackspotted Rockfish Complex `r run_bookmark("rougheye-blackspotted-rockfish-complex", ftext(""))`
+
+*Sebastes aleutianus/melanostictus* (394)  
+Order: Perciformes, Family: Sebastidae, 
+[FishBase 1](http://www.fishbase.org/summary/Sebastes-aleutianus),
+[FishBase 2](http://www.fishbase.org/summary/Sebastes-melanostictus)
+\
+Last Research Document: @starr2020rougheye
+\
+Last Science Advisory Report: @dfo2020rougheye
+\
+Species at Risk Act Management Plan Series: @dfo2012longspineidiots
+\
+COSEWIC Status Report: @cosewic2007rougheye
+\
+COSEWIC Status: Special Concern, SARA Status: Special Concern
+
+
+```{r rougheye-blackspotted-rockfish-complex-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/rougheye-blackspotted-rockfish-complex-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r rougheye-blackspotted-rockfish-complex-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/rougheye-blackspotted-rockfish-complex-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Pacific Ocean Perch `r run_bookmark("pacific-ocean-perch", ftext(""))`
+
+*Sebastes alutus* (396)  
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-alutus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=254573)
+\
+Last Research Document: @starr2025pop
+\
+Last Science Advisory Report: @dfo2024pop
+
+
+```{r pacific-ocean-perch-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/pacific-ocean-perch-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r pacific-ocean-perch-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/pacific-ocean-perch-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Redbanded Rockfish `r run_bookmark("redbanded-rockfish", ftext(""))`
+
+*Sebastes babcocki* (401)  
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-babcocki), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274775)
+\
+Last Research Document: @edwards2017redbanded
+
+
+```{r redbanded-rockfish-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/redbanded-rockfish-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r redbanded-rockfish-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/redbanded-rockfish-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Shortraker Rockfish `r run_bookmark("shortraker-rockfish", ftext(""))`
+
+*Sebastes borealis* (403)  
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-borealis), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274777)
+\
+Last Research Document: @schnute1999shortraker
+\
+Last Science Advisory Report: @dfo1999shortraker
+
+
+```{r shortraker-rockfish-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/shortraker-rockfish-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r shortraker-rockfish-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/shortraker-rockfish-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Silvergray Rockfish `r run_bookmark("silvergray-rockfish", ftext(""))`
+
+*Sebastes brevispinis* (405)  
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-brevispinis), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274778)
+\
+Last Research Document: @starr2016silvergray
+\
+Last Science Advisory Report: @dfo2014silvergray
+
+
+```{r silvergray-rockfish-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/silvergray-rockfish-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r silvergray-rockfish-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/silvergray-rockfish-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Widow Rockfish `r run_bookmark("widow-rockfish", ftext(""))`
+
+*Sebastes entomelas* (417)  
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-entomelas), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274791)
+\
+Last Research Document: @starr2021widow
+\
+Last Science Advisory Report: @dfo2019widow
+
+
+```{r widow-rockfish-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/widow-rockfish-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r widow-rockfish-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/widow-rockfish-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Yellowtail Rockfish `r run_bookmark("yellowtail-rockfish", ftext(""))`
+
+*Sebastes flavidus* (418)  
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-flavidus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274795)
+\
+Last Science Advisory Report: @dfo2025yellowtail
+
+
+```{r yellowtail-rockfish-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/yellowtail-rockfish-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r yellowtail-rockfish-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/yellowtail-rockfish-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Quillback Rockfish `r run_bookmark("quillback-rockfish", ftext(""))`
+
+*Sebastes maliger* (424)  
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-maliger), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274815)
+\
+Last Research Documents: @huynh2024qbin, @huynh2025qbout
+\
+Last Science Advisory Reports: @dfo2023QuillbackInside, @dfo2023QuillbackOutside
+\
+COSEWIC Status Report: @cosewic2009quillback
+\
+COSEWIC Status: Threatened
+
+
+```{r quillback-rockfish-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/quillback-rockfish-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r quillback-rockfish-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/quillback-rockfish-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Bocaccio `r run_bookmark("bocaccio", ftext(""))`
+
+*Sebastes paucispinis* (435)  
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-paucispinis), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274833)
+\
+Last Research Document: @starr2022bocaccio
+\
+Last Science Advisory Report: @dfo2020bocaccio
+\
+Last Science Response: @dfo2024bocaccio
+\
+COSEWIC Status Report: @cosewic2013bocaccio
+\
+COSEWIC Status: Endangered
+
+
+```{r bocaccio-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/bocaccio-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r bocaccio-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/bocaccio-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Canary Rockfish `r run_bookmark("canary-rockfish", ftext(""))`
+
+*Sebastes pinniger* (437)  
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-pinniger), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274836)
+\
+Last Research Document: @starr2023canary
+\
+Last Science Advisory Report: @dfo2023canarySAR
+\
+COSEWIC Status Report: @cosewic2007canary
+\
+COSEWIC Status: Threatened
+
+
+```{r canary-rockfish-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/canary-rockfish-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r canary-rockfish-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/canary-rockfish-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Redstripe Rockfish `r run_bookmark("redstripe-rockfish", ftext(""))`
+
+*Sebastes proriger* (439)  
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-proriger), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274838)
+\
+Last Research Document: @starr2021redstripe
+\
+Last Science Advisory Report: @dfo2018redstripe
+
+
+```{r redstripe-rockfish-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/redstripe-rockfish-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r redstripe-rockfish-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/redstripe-rockfish-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Yellowmouth Rockfish `r run_bookmark("yellowmouth-rockfish", ftext(""))`
+
+*Sebastes reedi* (440)  
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-reedi), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274840)
+\
+Last Research Document: @starr2022yellowmouth
+\
+Last Science Advisory Report: @dfo2022yellowmouth
+\
+COSEWIC Status Report: @cosewic2010yellowmouth
+\
+COSEWIC Status: Threatened
+
+
+```{r yellowmouth-rockfish-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/yellowmouth-rockfish-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r yellowmouth-rockfish-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/yellowmouth-rockfish-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Yelloweye Rockfish `r run_bookmark("yelloweye-rockfish", ftext(""))`
+
+*Sebastes ruberrimus* (442)  
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-ruberrimus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274844)
+\
+Last Research Documents: @cox2020YEout, @haggarty2022yelloweyeIN
+\
+Last Science Advisory Reports: @dfo2020yelloweyeinside, @dfo2020yelloweyeoutside
+\
+Species at Risk Act Management Plan Series and Last Science Responses: @dfo2020yelloweye, @dfo2023MPupdateYE, @dfo2023YErecovery
+\
+COSEWIC Status Report: @cosewic2020yelloweye
+\
+COSEWIC Status: Threatened, SARA Status: Special Concern
+
+
+```{r yelloweye-rockfish-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/yelloweye-rockfish-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r yelloweye-rockfish-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/yelloweye-rockfish-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Shortspine Thornyhead `r run_bookmark("shortspine-thornyhead", ftext(""))`
+
+*Sebastolobus alascanus* (451)  
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastolobus-alascanus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=282740)
+\
+Last Research Document: @starr2015shortspineidiots
+\
+Last Science Advisory Report: @dfo2016shortspineidiots
+
+
+```{r shortspine-thornyhead-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/shortspine-thornyhead-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r shortspine-thornyhead-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/shortspine-thornyhead-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Longspine Thornyhead `r run_bookmark("longspine-thornyhead", ftext(""))`
+
+*Sebastolobus altivelis* (453)  
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastolobus-altivelis), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=282741)
+\
+Last Research Document: @haigh2005longspineidiots
+\
+Species at Risk Act Management Plan Series: @dfo2012longspineidiots
+\
+COSEWIC Status Report: @cosewic2007longspine
+\
+COSEWIC Status: Special Concern, SARA Status: Special Concern
+
+
+```{r longspine-thornyhead-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/longspine-thornyhead-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r longspine-thornyhead-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/longspine-thornyhead-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Sablefish `r run_bookmark("sablefish", ftext(""))`
+
+*Anoplopoma fimbria* (455)  
+Order: Perciformes, Family: Anoplopomatidae, 
+[FishBase](http://www.fishbase.org/summary/Anoplopoma-fimbria), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=159463)
+\
+Last Research Documents: @cox2019sablefish, @cox2023sablefish, @johnson2024sablefish
+\
+Last Science Advisory Report: @dfo2023sablefishSAR
+\
+Last Science Response: @dfo2024sablefishmpSR
+
+
+```{r sablefish-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/sablefish-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r sablefish-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/sablefish-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Lingcod `r run_bookmark("lingcod", ftext(""))`
+
+*Ophiodon elongatus* (467)  
+Order: Perciformes, Family: Hexagrammidae, 
+[FishBase](http://www.fishbase.org/summary/Ophiodon-elongatus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=240745)
+\
+Last Research Documents: @king2011lingOutside, @holt2016lingSOG
+\
+Last Science Advisory Reports: @dfo2011lingOutside, @dfo2015lingSOG
+
+
+```{r lingcod-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/lingcod-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r lingcod-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/lingcod-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Arrowtooth Flounder `r run_bookmark("arrowtooth-flounder", ftext(""))`
+
+*Atheresthes stomias* (602)  
+Order: Pleuronectiformes, Family: Pleuronectidae, 
+[FishBase](http://www.fishbase.org/summary/Atheresthes-stomias), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=279792)
+\
+Last Research Document: @grandin2017arrowtooth
+\
+Last Science Advisory Report: @dfo2023arrowtooth
+
+
+```{r arrowtooth-flounder-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/arrowtooth-flounder-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r arrowtooth-flounder-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/arrowtooth-flounder-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Petrale Sole `r run_bookmark("petrale-sole", ftext(""))`
+
+*Eopsetta jordani* (607)  
+Order: Pleuronectiformes, Family: Pleuronectidae, 
+[FishBase](http://www.fishbase.org/summary/Eopsetta-jordani), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=280690)
+\
+Last Research Document: @starr2009petrale
+\
+Last Science Advisory Report: @dfo2025petrale
+
+
+```{r petrale-sole-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/petrale-sole-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r petrale-sole-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/petrale-sole-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Pacific Halibut `r run_bookmark("pacific-halibut", ftext(""))`
+
+*Hippoglossus stenolepis* (614)  
+Order: Pleuronectiformes, Family: Pleuronectidae, 
+[FishBase](http://www.fishbase.org/summary/Hippoglossus-stenolepis), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274290)
+\
+IPHC Stock Assessment: @iphc2025
+
+
+```{r pacific-halibut-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/pacific-halibut-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r pacific-halibut-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/pacific-halibut-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Southern Rock Sole `r run_bookmark("southern-rock-sole", ftext(""))`
+
+*Lepidopsetta bilineata* (621)  
+Order: Pleuronectiformes, Family: Pleuronectidae, 
+[FishBase](http://www.fishbase.org/summary/Lepidopsetta-bilineata), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=281305)
+\
+Last Research Document: @holt2016rocksole
+\
+Last Science Advisory Report: @dfo2014rocksole
+
+
+```{r southern-rock-sole-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/southern-rock-sole-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r southern-rock-sole-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/southern-rock-sole-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## Dover Sole `r run_bookmark("dover-sole", ftext(""))`
+
+*Microstomus pacificus* (626)  
+Order: Pleuronectiformes, Family: Pleuronectidae, 
+[FishBase](http://www.fishbase.org/summary/Microstomus-pacificus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274294)
+\
+Last Science Advisory Report: @dfo1999dover
+
+
+```{r dover-sole-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/dover-sole-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r dover-sole-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/dover-sole-pg-2.png")), dpi = NA)
+```
+
+\newpage
+
+## English Sole `r run_bookmark("english-sole", ftext(""))`
+
+*Parophrys vetulus* (628)  
+Order: Pleuronectiformes, Family: Pleuronectidae, 
+[FishBase](http://www.fishbase.org/summary/Parophrys-vetulus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=254393)
+\
+Last Research Document: @starr2009english
+\
+Last Science Advisory Report: @dfo1999english5CD
+
+
+```{r english-sole-1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/english-sole-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r english-sole-2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/english-sole-pg-2.png")), dpi = NA)
+```
+

@@ -1,79 +1,71 @@
-# Script to make RMD of plot pages
+# This file generates all the figures for the plot pages and the plot pages RMD
 
-# Load packages and functions --------------------------------------------------
-library(dplyr)
-# Suppress summarize info
+# Things to update below prior to running this script:
+# - [ ] check and complete the use instructions in the README.md file
+# - [ ] set 'build_dir' as the new report folder (line 18)
+# - [ ] set 'update_data' and 'update_cache' to 'TRUE' if data needs updated (lines 22-23)
+# - [ ] update 'plot_years' to the desired years to be included in the report (line 24)
+# - [ ] update 'report/COSEWIC-species.csv' if the status of any species has changed
+# - [ ] update 'report/spp-refs.csv' for new CSAS or SARA/COSEWIC reports
+
+# Load functions and suppress summarize info -----------------------------------
 options(dplyr.summarise.inform = FALSE)
 lapply(list.files("R", full.names = TRUE), source)
 
 # Set directories and paths
-build_dir <- "report/report-rmd"
-ext <- ".png"
 data_cache_path <- here::here("data-cache")
 dir.create(data_cache_path, showWarnings = FALSE)
+build_dir <- "report/report-rmd-2026"
+fig_store_dir <- here::here(paste0(build_dir), "figs")
+
+# Set variables
+update_data <- FALSE
+update_cache <- FALSE
+plot_years <- 2022:2026
+fig_ext <- ".png"
+fig_units <- "mm"
+fig_dpi <- 200
+
 
 # Load species list ------------------------------------------------------------
 file <- here::here("data", "species.csv")
 spp <- get_spp_names(file)
 spp_list <- as.list(spp$spp_w_hyphens)
 
-spp$species_common_name[spp$species_common_name == "rougheye blackspotted rockfish complex"] <- "rougheye/blackspotted rockfish complex"
+spp$species_common_name[spp$species_common_name == "rougheye blackspotted rockfish complex"] <-
+  "rougheye/blackspotted rockfish complex"
+spp$species_common_name[spp$species_common_name == "pacific spiny dogfish"] <-
+  "north pacific spiny dogfish"
 
 filenames <- file.path(data_cache_path, paste0(spp$spp_w_hyphens, ".rds"))
 
-# Update data cache ------------------------------------------------------------
 
-# for (i in seq_along(spp$species_common_name)) {
-#   .s <- spp$species_common_name[i]
-#   cat(.s, "\n")
-#   d <- list()
-#   if (!file.exists(filenames[i])) {
-#     d[["commercial_samples"]] <-
-#       gfdata::get_commercial_samples(
-#         species = .s,
-#         unsorted_only = FALSE,
-#         return_all_lengths = TRUE
-#       )
-#     d[["catch"]] <- gfdata::get_catch(.s)
-#     saveRDS(d, file = filenames[i])
-#   }
-# }
+# Update data if required ------------------------------------------------------
 
-# Calculate proportion of data from at-sea or dockside -------------------------
+# Last pull: 2026-Oct-22, for a 2022--2026 report
 
-# ls_data_source <- lapply(spp$spp_w_hyphens, data_source)
-#
-# column_names <- c("species", "dockside", "atsea")
-# sources <- data.frame(matrix(nrow = 0, ncol = length(column_names)))
-# colnames(sources) <- column_names
-#
-# for (i in seq_along(spp$spp_w_hyphens)) {
-#   sources[i,] <- data.frame(
-#     species = ls_data_source[[i]]$species,
-#     dockside = ls_data_source[[i]]$dockside,
-#     atsea = ls_data_source[[i]]$atsea
-#   )
-# }
-#
-# write.csv(sources, paste0(here::here("data"), "/", "data_sources", ".csv"), row.names = FALSE)
+# Update data cache
+# Contains commercial specimen and catch for each species
+# Not saved on the repository - must run to before making plot pages
+if (update_cache) {
+  pull_data(update_data,
+            spp,
+            filenames)
+}
 
+# Update fishing event data (for spatial info)
+get_FE_dat(update_data,
+           plot_years)
 
-# Gather and arrange some metadata ---------------------------------------------
+# Update Sablefish head data (for Sablefish lengths predicted from head measurements)
+get_sablefish_heads(update_data)
 
-# if (!file.exists(here::here("report", "itis.rds"))) {
-#   cls <- taxize::classification(spp$itis_tsn[!is.na(spp$itis_tsn)], db = 'itis')
-#   saveRDS(cls, file = here::here("report", "itis.rds"))
-# } else {
-#   cls <- readRDS(here::here("report", "itis.rds"))
-# }
-# cls <- plyr::ldply(cls) %>%
-#   rename(itis_tsn = .id) %>%
-#   filter(rank %in% c('order', 'family')) %>%
-#   reshape2::dcast(itis_tsn ~ rank, value.var = 'name')
-# spp <- left_join(spp, mutate(cls, itis_tsn = as.integer(itis_tsn)), by = "itis_tsn")
+spp$species_common_name[spp$species_common_name == "north pacific spiny dogfish"] <-
+  "pacific spiny dogfish"
+
+# Gather and arrange species metadata ------------------------------------------
 
 # Use WoRMS ID for taxonomic info instead of itis (WoRMS is more up to date)
-
 worms_file <- here::here("report", "worms.rds")
 
 if (!file.exists(worms_file)) {
@@ -94,7 +86,7 @@ cls <- cls |>
   ) |>
   dplyr::rename_with(tolower)
 
-spp <- left_join(spp, cls, by = "worms_id")
+spp <- dplyr::left_join(spp, cls, by = "worms_id")
 
 spp$order[spp$species_common_name == "rougheye/blackspotted rockfish complex"] <-
   spp$order[spp$species_common_name == "pacific ocean perch"]
@@ -106,10 +98,10 @@ spp$family[spp$species_common_name == "rougheye/blackspotted rockfish complex"] 
 # https://species-registry.canada.ca/index-en.html#/species?ranges=1,18&taxonomyId=4&sortBy=commonNameSort&sortDirection=asc&pageSize=10
 # on 2023-04-18
 cos <- readr::read_csv(here::here("report/COSEWIC-species.csv"), show_col_types = FALSE)
-cos <- rename(cos, species_common_name = `COSEWIC common name`,
-              species_science_name = `Scientific name`,
-              cosewic_status = `COSEWIC status`,
-              sara_status = `Schedule status`)
+cos <- dplyr::rename(cos, species_common_name = `COSEWIC common name`,
+                     species_science_name = `Scientific name`,
+                     cosewic_status = `COSEWIC status`,
+                     sara_status = `Schedule status`)
 # duplicate of inside YE:
 cos <- dplyr::filter(cos, !grepl("Pacific Ocean outside waters population", `COSEWIC population`))
 cos <- dplyr::select(cos, species_common_name, species_science_name, cosewic_status, sara_status)
@@ -133,25 +125,23 @@ spp$other_ref_cite <- gsub(", ", ", @", spp$other_ref_cite)
 spp$species_common_name[spp$species_common_name == "rougheye blackspotted rockfish complex"] <- "rougheye/blackspotted rockfish complex"
 #filenames <- file.path(data_cache_path, paste0(spp$spp_w_hyphens, ".rds"))
 
-summaries <- readr:: read_csv(here::here("report/spp_summaries.csv"), show_col_types = FALSE)
+# summaries <- readr:: read_csv(here::here("report/spp_summaries.csv"), show_col_types = FALSE)
+# spp <- dplyr::left_join(spp, summaries, by = "species_common_name")
 
-spp <- dplyr::left_join(spp, summaries, by = "species_common_name")
-
-spp <- spp %>%
+spp <- spp |>
   dplyr::arrange(species_code)
+
 
 # Check for and make missing species plot pages --------------------------------
 missing_spp <- NULL
 
 # Check figs folder if any species missing
 for (i in 1:length(spp_list)) {
-  fig_check <- paste0(here::here("report", "report-rmd", "figs"), "/", spp_list[i])
-  fig_check1 <- paste0(fig_check, "-pg-1", ext)
-  fig_check2 <- paste0(fig_check, "-pg-2", ext)
-  fig_check3 <- paste0(fig_check, "-pg-3", ext)
-  fig_check4 <- paste0(fig_check, "-pg-4", ext)
+  fig_check <- paste0(here::here(), "/", build_dir, "/" , "figs", "/", spp_list[i])
+  fig_check1 <- paste0(fig_check, "-pg-1", fig_ext)
+  fig_check2 <- paste0(fig_check, "-pg-2", fig_ext)
 
-  missing <- !file.exists(fig_check1) | !file.exists(fig_check2) | !file.exists(fig_check3) | !file.exists(fig_check4)
+  missing <- !file.exists(fig_check1) | !file.exists(fig_check2)
 
   if (!missing){
     print(paste0("Figure pages for ", spp_list[i], " already exists"))
@@ -161,14 +151,18 @@ for (i in 1:length(spp_list)) {
 }
 
 # Make pages for missing species
-suppressWarnings(
-for (i in 1:length(missing_spp)) {
-  plot_layout_pg_1(missing_spp[i])
-  plot_layout_pg_2(missing_spp[i])
-  plot_layout_pg_3(missing_spp[i])
-  plot_layout_pg_4(missing_spp[i])
+if (!is.null(missing_spp)) {
+  suppressWarnings(
+    for (i in 1:length(missing_spp)) {
+      plot_layout_pg_1(missing_spp[i], years = plot_years, fl_path_store = fig_store_dir,
+                       fl_type = fig_ext, units = fig_units, dpi = fig_dpi)
+      plot_layout_pg_2(missing_spp[i], years = plot_years, fl_path_store = fig_store_dir,
+                       fl_type = fig_ext, units = fig_units, dpi = fig_dpi)
+    }
+  )
 }
-)
+
+
 # Generate plot-pages.RMD ------------------------------------------------------
 temp <- lapply(spp$species_common_name, function(x) {
 
@@ -186,7 +180,7 @@ temp <- lapply(spp$species_common_name, function(x) {
   cosewic_status <- spp$cosewic_status[spp$species_common_name == x]
   cosewic_report <- spp$cosewic_status_reports[spp$species_common_name == x]
   worms_id <- spp$worms_id[spp$species_common_name == x]
-  summary_pgraph <- spp$summary[spp$species_common_name == x]
+  #summary_pgraph <- spp$summary[spp$species_common_name == x]
 
   resdoc_text <- if (grepl(",", resdoc)) {
     paste0("Last Research Document", "s: ")
@@ -200,11 +194,11 @@ temp <- lapply(spp$species_common_name, function(x) {
   }
 
   i <- 1
-  out[[i]] <- "\\clearpage\n"
+  out[[i]] <- "\\newpage\n"
   i <- i + 1
-  out[[i]] <- paste0("## ", spp_title, " {#sec:", spp_hyphen, "}\n")
+  out[[i]] <- paste0("## ", spp_title, " `r run_bookmark(\"", spp_hyphen, "\", ftext(\"\"))`\n")
   i <- i + 1
-  out[[i]] <- paste0(emph(latin_name), " (", species_code, ")", "\\\n",
+  out[[i]] <- paste0("*", latin_name,"*", " (", species_code, ")  ", "\n",
                      "Order", ": ", spp$order[spp$species_common_name == x], ", ",
                      "Family", ": ", spp$family[spp$species_common_name == x],
                      ", ")
@@ -291,84 +285,31 @@ temp <- lapply(spp$species_common_name, function(x) {
   }
   out[[i]] <- "\n"
   i <- i + 1
-  # if (species_code == "225") {
-  #     out[[i]] <- "Note that Pacific Hake undergoes a directed joint
-  #     Canada-US coastwide survey and annual assessment. The most recent stock
-  #     assessment should be consulted for details on stock status."
-  #     # out[[i]] <- paste0(out[[i]], "\n")
-  #     i <- i + 1
-  # }
-  # if (species_code == "614") {
-  #     out[[i]] <- "Note that Pacific Halibut undergoes thorough assessment by the
-  #     International Pacific Halibut Commission based on the annual
-  #     standardized setline survey. The most recent stock assessment
-  #     should be consulted for details on stock status."
-  #   # out[[i]] <- paste0(out[[i]], "\n")
-  #   i <- i + 1
-  # }
-  # if (species_code == "455") {
-  #     out[[i]] <- "Note that Sablefish undergoes directed annual trap surveys,
-  #     which are used for stock assessment. The most recent stock assessment should be
-  #     consulted for details on stock status."
-  #   # out[[i]] <- paste0(out[[i]], "\n")
-  #   i <- i + 1
-  # }
-  out[[i]] <- paste0("\n", summary_pgraph)
+  # out[[i]] <- paste0("\n", summary_pgraph)
+  # i <- i + 1
+  out[[i]] <- paste0("```{r ", spp_hyphen, "-1, ", "echo=FALSE, out.width=", "\"100", "%\"", "}")
   i <- i + 1
-  out[[i]] <- "\\fancyhead{}"
+
+  out[[i]] <- paste0("knitr::include_graphics(normalizePath(here::here(\"report/report-rmd-2026/figs/",
+                     spp_hyphen, "-pg-1", fig_ext, "\"", ")), dpi = NA)")
   i <- i + 1
-  out[[i]] <- "\\renewcommand{\\headrulewidth}{0pt}"
+  out[[i]] <- "```\n"
   i <- i + 1
-  out[[i]] <- "\\renewcommand{\\footrulewidth}{0pt}"
+  out[[i]] <- "\\newpage\n"
   i <- i + 1
-  out[[i]] <- "\\fancyfoot[c]{\\sffamily\\thepage}"
+  out[[i]] <- paste0("```{r ", spp_hyphen, "-2, ", "echo=FALSE, out.width=", "\"100", "%\"", "}")
   i <- i + 1
-  out[[i]] <- paste0("\\fancyhead[CO,CE]{",spp_title, "}")
+
+  out[[i]] <- paste0("knitr::include_graphics(normalizePath(here::here(\"report/report-rmd-2026/figs/",
+                     spp_hyphen, "-pg-2", fig_ext, "\"", ")), dpi = NA)")
   i <- i + 1
-  out[[i]] <- "\\thispagestyle{plain}"
-  i <- i + 1
-  out[[i]] <- "\\begin{figure}[b!]"
-  i <- i + 1
-  out[[i]] <- paste0("\\centering\\includegraphics[width=6.8in]{figs/",
-                     spp_hyphen, "-pg-1", ext, "}")
-  i <- i + 1
-  out[[i]] <- "\\end{figure}"
-  i <- i + 1
-  out[[i]] <- "\\clearpage"
-  i <- i + 1
-  out[[i]] <- "\\begin{figure}[b!]"
-  i <- i + 1
-  out[[i]] <- paste0("\\centering\\includegraphics[width=6.8in]{figs/",
-                     spp_hyphen, "-pg-2", ext, "}")
-  i <- i + 1
-  out[[i]] <- "\\end{figure}"
-  i <- i + 1
-  out[[i]] <- "\\clearpage"
-  i <- i + 1
-  out[[i]] <- "\\begin{figure}[b!]"
-  i <- i + 1
-  out[[i]] <- paste0("\\centering\\includegraphics[width=6.8in]{figs/",
-                     spp_hyphen, "-pg-3", ext, "}")
-  i <- i + 1
-  out[[i]] <- "\\end{figure}"
-  i <- i + 1
-  out[[i]] <- "\\clearpage"
-  i <- i + 1
-  out[[i]] <- "\\begin{figure}[b!]"
-  i <- i + 1
-  out[[i]] <- paste0("\\centering\\includegraphics[width=6.1in]{figs/",
-                     spp_hyphen, "-pg-4", ext, "}")
-  i <- i + 1
-  out[[i]] <- "\\end{figure}\n"
-  i <- i + 1
-  out[[i]] <- "\n"
+  out[[i]] <- "```\n"
   out
 })
 
 temp <- lapply(temp, function(x) paste(x, collapse = "\n"))
 temp <- paste(temp, collapse = "\n")
 temp <- c("<!-- This page has been automatically generated: do not edit by hand -->\n",
-          "\\pagestyle{fancy}\n",
           temp)
 con <- file(file.path(build_dir, "05-plot-pages.Rmd"), encoding = "UTF-8")
 writeLines(temp, con = con)

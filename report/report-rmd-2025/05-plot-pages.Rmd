@@ -1,0 +1,1202 @@
+<!-- This page has been automatically generated: do not edit by hand -->
+
+\pagestyle{fancy}
+
+\clearpage
+
+## Pacific Spiny Dogfish {#sec:pacific-spiny-dogfish}
+
+\emph{Squalus suckleyi} (44)\
+Order: Squaliformes, Family: Squalidae, 
+[FishBase](http://www.fishbase.org/summary/Squalus-suckleyi), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=299224)
+\
+Last Research Document: @galluci2011dogfish
+\
+Last Science Advisory Report: @dfo2010dogfish
+\
+COSEWIC Status Report: @cosewic2011dogfish
+\
+COSEWIC Status: Special Concern
+
+
+
+Pacific Spiny Dogfish were caught mostly by hook and line, but were also caught by bottom and midwater trawl. They were caught more commonly in the southern regions (Areas 3CD and 4B). The catch peaked in 2004, then declined on average until 2014, with minor peaks in 2007 and 2009. Increased hook and line catches in the early 2000s could be due to an effort transfer from the salmon fishery with the introduction of the Pacific Fisheries Adjustment and Restructuring (PFAR) program of the late 1990s [@dfo2012dogfish]. Specimen collection was highest in Area 3C and peaked in 1998. Unsorted specimen collection occurred from 1996 to 2016, lacking data in 2005, 2007, and 2008. Sorted specimen collection occurred from 1996 to 2019, lacking data in 1997, 2012, and 2015. Roughly a third of the unsorted specimens had latitude and longitude data. Cumulative total sampling matched cumulative total catch in a few years (2012--2014) with biological sampling. Between 1996 and 2022, 35,449 unsorted specimens were collected, and of these, 320 (<1%) had age structures, but none have been aged. All unsorted specimens had lengths; of these, 21,934 (62%) were sexed, but none had weights. Since there were no age data to plot, the age frequency plot was replaced by a second length-frequency plot for fork lengths.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Pacific Spiny Dogfish}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/pacific-spiny-dogfish-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/pacific-spiny-dogfish-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/pacific-spiny-dogfish-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/pacific-spiny-dogfish-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Big Skate {#sec:big-skate}
+
+\emph{Beringraja binoculata} (56)\
+Order: Rajiformes, Family: Rajidae, 
+[FishBase](http://www.fishbase.org/summary/Beringraja-binoculata), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=1021330)
+\
+Last Research Document: @king2015biglongnoseskate
+\
+Last Science Advisory Report: @dfo2014biglongnoseskate
+\
+COSEWIC Status Report: @cosewic2007annualrep
+
+
+
+Big Skate were caught mostly by bottom trawl, and occasionally by midwater trawl and hook and line. The catch and specimen collection mainly occurred in Areas 5D and 5B. The other areas had little, if any, catch. The largest catch and specimen collection occurred in 2003, both of which have since generally declined. The increased sampling in 2003 was due to a tagging project conducted with industry [@king2010bigskate]. Unsorted specimens were collected annually from 2001 to 2015. Sorted specimen collection occurred from 2001 to 2016, with gaps from 2006 to 2009 and 2013 to 2015. All unsorted specimens had latitude and longitude data. Cumulative total sampling and catch profiles matched during roughly half of the years with biological sampling, particularly from 2002 to 2005. Area 5B had the most representative sampling. Between 1996 and 2022, 6,850 unsorted specimens were collected, and none had age structures. All unsorted specimens had lengths; of these, 58 (<1%) were sexed, and none had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Big Skate}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/big-skate-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/big-skate-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/big-skate-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/big-skate-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Longnose Skate {#sec:longnose-skate}
+
+\emph{Raja rhina} (59)\
+Order: Rajiformes, Family: Rajidae, 
+[FishBase](http://www.fishbase.org/summary/Raja-rhina), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=271581)
+\
+Last Research Document: @king2015biglongnoseskate
+\
+Last Science Advisory Report: @dfo2014biglongnoseskate
+\
+COSEWIC Status Report: @cosewic2007annualrep
+\
+COSEWIC Status: Not at Risk
+
+
+
+Longnose Skate were caught mostly by bottom trawl and hook and line, and occasionally by midwater trawl. Longnose Skate was caught in all areas, but the catch was slightly higher in Area 3C. Specimen collection was sparse and from bottom trawl only. All specimens had latitude and longitude data. Cumulative total sampling did not match cumulative total catch in most years with biological sampling. Between 1996 and 2022, 175 unsorted specimens were collected, but none had age structures. All unsorted specimens had lengths, but none were sexed or had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Longnose Skate}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/longnose-skate-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/longnose-skate-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/longnose-skate-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/longnose-skate-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Pacific Cod {#sec:pacific-cod}
+
+\emph{Gadus macrocephalus} (222)\
+Order: Gadiformes, Family: Gadidae, 
+[FishBase](http://www.fishbase.org/summary/Gadus-macrocephalus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=254538)
+\
+Last Research Document: @forrest2020pcod
+\
+Last Science Advisory Report: @dfo2019pcod3cd5abcd
+\
+Last Science Response: @dfo2021pcod, @dfo2024pcodWCVI
+
+
+
+Pacific Cod were caught mostly by bottom trawl. Catch and specimen collection were highest in Area 5D. Total catch fluctuated over the years, peaking in 1997, 2005, and 2010. Specimen collection similarly peaked in 1998, 2004, and 2010. Unsorted specimens were collected annually from 1996 to 2017. Sorted specimens were collected annually from 1996 to 2014 and from 2016 to 2019. Most unsorted specimens had latitude and longitude data. Cumulative total sampling and catch profiles matched most of the years with biological sampling, particularly from 2002 to 2015. Between 1996 and 2022, 122,475 unsorted specimens were collected, and of these, 394 (<1%) had age structures, and 25 (<1% of specimens; 6% of age structures) have been aged. Both otolith and fin ray ageing methods for Pacific Cod are considered challenging [@chilton1982age], so age structures were rarely collected or aged. All unsorted specimens had lengths; of these, 1,758 (1%) were sexed, while 1,024 (<1%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Pacific Cod}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/pacific-cod-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/pacific-cod-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/pacific-cod-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/pacific-cod-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Pacific Hake {#sec:pacific-hake}
+
+\emph{Merluccius productus} (225)\
+Order: Gadiformes, Family: Merlucciidae, 
+[FishBase](http://www.fishbase.org/summary/Merluccius-productus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=272458)
+\
+Last joint Canada-US stock assessment: @johnson2025hake
+
+
+
+Pacific Hake were caught mostly by midwater trawl. The catch and specimen collection were highest in Area 3C up to 2015, after which the catch was higher in Area 3D in some years. Total catch fluctuated over time, peaking around 1996--1999, 2004, and 2018--2020. Total specimen collection has fluctuated but declined on average since 1996. Unsorted specimens were collected annually over the 27-year time period of this study. Sorted specimen collection occurred in all years except 2014 and 2015. Approximately 16% of the unsorted specimens had latitude and longitude data. Cumulative total sampling and catch profiles matched for most of the years with biological sampling, particularly from 2005 to 2015. Between 1996 and 2022, 519,976 unsorted specimens were collected, and of these, 137,233 (26%) had age structures, and 24,854 (5% of specimens; 18% of age structures) have been aged. The SCL regularly ages commercial hake otoliths for the annual stock assessment work done jointly by DFO and the National Oceanic and Atmospheric Administration (NOAA). All unsorted specimens had lengths; of these, 506,759 (97%) were sexed, while 22,621 (4%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Pacific Hake}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/pacific-hake-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/pacific-hake-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/pacific-hake-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/pacific-hake-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Walleye Pollock {#sec:walleye-pollock}
+
+\emph{Gadus chalcogrammus} (228)\
+Order: Gadiformes, Family: Gadidae, 
+[FishBase](http://www.fishbase.org/summary/Gadus-chalcogrammus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=300735)
+\
+Last Research Document: @starr2021pollock
+\
+Last Science Advisory Report: @dfo2018pollock
+
+
+
+Walleye Pollock were caught mostly by midwater trawl and occasionally by bottom trawl. Catch and specimen collection mainly occurred in Areas 5D, 3C, and 4B. Catch peaked in 2021, trending upward since 1996 on average. Specimen collection peaked in 1996, 2001, and 2020. Unsorted specimens were collected annually from 1996 to 2018. Sorted specimen collection occurred from 1996 to 2007, in 2009 and 2011, and from 2016 to 2020. Roughly half of the unsorted samples had latitude and longitude data. Cumulative total sampling profiles and cumulative total catch profiles matched in half of the years with biological sampling. Between 1996 and 2022, 20,960 unsorted specimens were collected, and of these, 12,759 (61%) had age structures, but none have been aged due to unreliable ages in survey samples [@starr2021pollock]. All unsorted specimens had lengths; of these, 16,447 (78%) were sexed, while 1,275 (6%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Walleye Pollock}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/walleye-pollock-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/walleye-pollock-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/walleye-pollock-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/walleye-pollock-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Rougheye/Blackspotted Rockfish Complex {#sec:rougheye-blackspotted-rockfish-complex}
+
+\emph{Sebastes aleutianus/melanostictus} (394)\
+Order: Perciformes, Family: Sebastidae, 
+[FishBase 1](http://www.fishbase.org/summary/Sebastes-aleutianus),
+[FishBase 2](http://www.fishbase.org/summary/Sebastes-melanostictus)
+\
+Last Research Document: @starr2020rougheye
+\
+Last Science Advisory Report: @dfo2020rougheye
+\
+Species at Risk Act Management Plan Series: @dfo2012longspineidiots
+\
+COSEWIC Status Report: @cosewic2007rougheye
+\
+COSEWIC Status: Special Concern, SARA Status: Special Concern
+
+
+
+Rougheye-Blackspotted Rockfish were caught mostly by bottom and midwater trawl, hook, and line, and occasionally by trap. Area 5E had the largest catch and specimen collection. Catch has remained relatively stable but has slowly decreased on average since 2009. Specimen collection peaked in 1999, then quickly declined. Unsorted specimens were collected annually from 1996 to 2018. Sorted specimens were collected from 1996 to 2009, in 2011, and from 2016 to 2019. Nearly all of the unsorted specimens had latitude and longitude data. Cumulative total samples and cumulative total catch matched in roughly half of the years with biological sampling. Between 1996 and 2022, 8,021 unsorted specimens were collected, and of these, 7,223 (90%) had age structures, and 1,492 (19% of specimens; 21% of age structures) have been aged. All unsorted specimens had lengths; of these, 7,044 (88%) were sexed, while 2,128 (27%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Rougheye/Blackspotted Rockfish Complex}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/rougheye-blackspotted-rockfish-complex-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/rougheye-blackspotted-rockfish-complex-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/rougheye-blackspotted-rockfish-complex-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/rougheye-blackspotted-rockfish-complex-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Pacific Ocean Perch {#sec:pacific-ocean-perch}
+
+\emph{Sebastes alutus} (396)\
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-alutus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=254573)
+\
+Last Research Document: @starr2025pop
+\
+Last Science Advisory Report: @dfo2024pop
+
+
+
+Pacific Ocean Perch were caught mostly by bottom trawl and occasionally by midwater trawl. Areas 5E and 5B had the highest catch. The catch has slowly decreased, on average, since the early 2000s. Specimen collection was highest in Area 5B. Specimen collection peaked suddenly in 1998, then declined until 2007, and has since remained low. Unsorted specimen collection occurred annually from 1997 to 2018 and in 2020. Sorted specimen collection occurred annually from 1996 to 2011 and from 2016 to 2019. Nearly all of the unsorted samples had latitude and longitude data. Cumulative total sampling and catch profiles matched in most years with biological sampling, particularly from 2001 to 2014. Between 1996 and 2022, 68,746 unsorted specimens were collected, and of these, 33,104 (48%) had age structures, and 12,771 (19% of specimens; 39% of age structures) had been aged. All unsorted specimens had lengths; of these, 35,055 (51%) were sexed, while 1,088 (2%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Pacific Ocean Perch}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/pacific-ocean-perch-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/pacific-ocean-perch-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/pacific-ocean-perch-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/pacific-ocean-perch-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Redbanded Rockfish {#sec:redbanded-rockfish}
+
+\emph{Sebastes babcocki} (401)\
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-babcocki), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274775)
+\
+Last Research Document: @edwards2017redbanded
+
+
+
+Redbanded Rockfish were caught mostly by bottom trawl and hook and line, and occasionally by midwater trawl. Catch was marginally higher in Area 5B. Catch remained consistent over time, with minor fluctuations. Specimen collection was highest in 2000, with minor peaks in 1998, 2004, and 2009. Unsorted specimen collection was limited and inconsistent from 1996 to 2013. Sorted specimen collection occurred from 1997 to 2009 and in 2015. Nearly all of the unsorted specimens had latitude and longitude data. Cumulative total sampling and catch profiles did not match in the years with biological sampling. Between 1996 and 2022, 1,135 unsorted specimens were collected, and of these, 676 (60%) had age structures, and 386 (34% of specimens; 57% of age structures) have been aged. All unsorted specimens had lengths; of these, 677 (60%) were sexed, while 157 (14%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Redbanded Rockfish}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/redbanded-rockfish-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/redbanded-rockfish-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/redbanded-rockfish-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/redbanded-rockfish-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Shortraker Rockfish {#sec:shortraker-rockfish}
+
+\emph{Sebastes borealis} (403)\
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-borealis), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274777)
+\
+Last Research Document: @schnute1999shortraker
+\
+Last Science Advisory Report: @dfo1999shortraker
+
+
+
+Shortraker Rockfish were caught mostly by hook, line, and bottom trawl, and occasionally by midwater trawl. Areas 5E and 3D had marginally higher catch. Catch remained relatively stable over time, with minor fluctuations. Specimen collection was limited and infrequent. Cumulative total sampling and catch profiles did not match. Between 1996 and 2022, 49 unsorted specimens were collected, and of these, 49 (100%) had age structures, but none have been aged. All unsorted specimens had lengths; of these, 49 (100%) were sexed, while 48 (98%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Shortraker Rockfish}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/shortraker-rockfish-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/shortraker-rockfish-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/shortraker-rockfish-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/shortraker-rockfish-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Silvergray Rockfish {#sec:silvergray-rockfish}
+
+\emph{Sebastes brevispinis} (405)\
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-brevispinis), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274778)
+\
+Last Research Document: @starr2016silvergray
+\
+Last Science Advisory Report: @dfo2014silvergray
+
+
+
+Silvergray Rockfish were caught mostly by bottom trawl, and occasionally by hook, line, and midwater trawl. Catch occurred relatively evenly across areas except for Areas 5D, 3C, and 4B, where the catch was low or negligible. The catch remained relatively stable over time. Specimen collection peaked in 2001, then declined quickly. Unsorted specimens were collected annually from 1996 to 2017. Sorted specimen collection occurred from 1996 to 2009, in 2012 and 2014, and from 2016 to 2019. Nearly all of the unsorted specimens had latitude and longitude data. Cumulative total sampling and catch profiles matched in most years with biological sampling, particularly from 2001 to 2013. Between 1996 and 2022, 17,786 unsorted specimens were collected, and of these, 13,142 (74%) had age structures, and 4,992 (28% of specimens; 38% of age structures) have been aged. All unsorted specimens had lengths; of these, 13,457 (76%) were sexed, while 1,080 (6%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Silvergray Rockfish}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/silvergray-rockfish-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/silvergray-rockfish-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/silvergray-rockfish-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/silvergray-rockfish-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Widow Rockfish {#sec:widow-rockfish}
+
+\emph{Sebastes entomelas} (417)\
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-entomelas), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274791)
+\
+Last Research Document: @starr2021widow
+\
+Last Science Advisory Report: @dfo2019widow
+
+
+
+Widow Rockfish were caught mostly by midwater and bottom trawl. Catch and specimen collection were highest in Areas 5A and 3CD. Catch was relatively stable over time, with minor fluctuations. Specimen collection peaked suddenly in 1998 and then decreased. Unsorted specimen collection occurred from 1996 to 2017, lacking data in 1999. Sorted specimen collection occurred from 1996 to 2009, in 2011, and from 2016 to 2020. Nearly all of the unsorted samples had latitude and longitude data. Cumulative total sampling and cumulative total catch profiles matched in half of the years with biological sampling. Between 1996 and 2022, 8,141 unsorted specimens were collected, and of these, 5,158 (63%) had age structures, and 3,742 (46% of specimens; 73% of age structures) have been aged. All unsorted specimens had lengths; of these, 5,196 (64%) were sexed, while 560 (7%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Widow Rockfish}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/widow-rockfish-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/widow-rockfish-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/widow-rockfish-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/widow-rockfish-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Yellowtail Rockfish {#sec:yellowtail-rockfish}
+
+\emph{Sebastes flavidus} (418)\
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-flavidus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274795)
+\
+Last Science Advisory Report: @dfo2025yellowtail
+
+
+
+Yellowtail Rockfish were caught mostly by bottom and midwater trawl. Catch and specimen collection was highest in Area 3D. The catch remained stable over time. Specimen collection peaked in 1999, quickly decreased until 2004, and then remained low. Unsorted specimens were collected annually from 1996 to 2018. Sorted specimens were collected from 1996 to 2013 and from 2016 to 2018. Roughly half of the unsorted samples had latitude and longitude data. Cumulative total sampling and catch profiles matched in roughly half of the years with biological sampling, especially 2002--2015. Between 1996 and 2022, 30,351 unsorted specimens were collected, and of these, 22,807 (75%) had age structures, and 9,685 (32% of specimens; 42% of age structures) have been aged. All unsorted specimens had lengths; of these, 23,421 (77%) were sexed, while 1,447 (5%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Yellowtail Rockfish}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/yellowtail-rockfish-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/yellowtail-rockfish-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/yellowtail-rockfish-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/yellowtail-rockfish-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Quillback Rockfish {#sec:quillback-rockfish}
+
+\emph{Sebastes maliger} (424)\
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-maliger), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274815)
+\
+Last Research Documents: @huynh2024qbin, @huynh2025qbout
+\
+Last Science Advisory Reports: @dfo2023QuillbackInside, @dfo2023QuillbackOutside
+\
+COSEWIC Status Report: @cosewic2009quillback
+\
+COSEWIC Status: Threatened
+
+
+
+Quillback Rockfish were caught mostly by hook and line. Catch was highest in Area 4B from 1996 to 2001, then marginally higher in Areas 5A and 5C from 2002 to 2022. Commercial catch was highest in 1996, then decreased until 2002, after which it remained stable. Specimen collection was highest in Area 4B and peaked in 2001. Unsorted specimen collection was limited and inconsistent between 1996 and 2015. Sorted specimen collection occurred from 1996 to 2008, lacking data in 1997 and from 2001 to 2003. Few of the unsorted samples had latitude and longitude data. Cumulative total sampling and catch profiles did not match in years with biological sampling. Between 1996 and 2022, 1,404 unsorted specimens were collected, and of these, 1,349 (96%) had age structures, and 868 (62% of specimens; 64% of age structures) have been aged. All unsorted specimens had lengths; of these, 1,354 (96%) were sexed, while 1,141 (81%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Quillback Rockfish}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/quillback-rockfish-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/quillback-rockfish-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/quillback-rockfish-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/quillback-rockfish-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Bocaccio {#sec:bocaccio}
+
+\emph{Sebastes paucispinis} (435)\
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-paucispinis), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274833)
+\
+Last Research Document: @starr2022bocaccio
+\
+Last Science Advisory Report: @dfo2020bocaccio
+\
+Last Science Response: @dfo2024bocaccio
+\
+COSEWIC Status Report: @cosewic2013bocaccio
+\
+COSEWIC Status: Endangered
+
+
+
+Bocaccio were caught mostly by bottom and midwater trawl and occasionally by hook and line. The catch and specimen collection was marginally higher in Areas 5AB and 3CD. There have been no reported trawl landings of Bocaccio from the Strait of Georgia since 1983 [@cosewic2002bocaccio]. Any catch in 4B came from minor areas 12 (Queen Charlotte Strait) and 20 (Juan de Fuca Strait) (Figure \@ref(fig:minor-area-map)). The largest catch occurred in 2022, while specimen collection peaked in 1999, 2004, and 2019. Unsorted specimen collection occurred from 2004 to 2020, but lacked data in 2012 and from 2016 to 2019. Sorted specimen collection occurred from 1996 to 2020, but had many gaps. Nearly all unsorted samples had latitude and longitude data. Cumulative total sampling did not match cumulative total catch in most years with biological samples. Between 1996 and 2022, 1,467 unsorted specimens were collected, and of these, 1,382 (94%) had age structures, and 1,206 (82% of specimens; 87% of age structures) had been aged. All unsorted specimens had lengths; of these, 1,353 (92%) were sexed, while 50 (3%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Bocaccio}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/bocaccio-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/bocaccio-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/bocaccio-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/bocaccio-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Canary Rockfish {#sec:canary-rockfish}
+
+\emph{Sebastes pinniger} (437)\
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-pinniger), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274836)
+\
+Last Research Document: @starr2023canary
+\
+Last Science Advisory Report: @dfo2023canarySAR
+\
+COSEWIC Status Report: @cosewic2007canary
+\
+COSEWIC Status: Threatened
+
+
+
+Canary Rockfish were caught mostly by bottom and midwater trawl, and occasionally by hook and line. Area 3D had the most catch and specimens collected. Catch remained relatively consistent, while specimen collection decreased significantly after peaking in 1999. Unsorted specimen collection occurred from 1996 to 2018, lacking data in 2000 and 2016. Sorted specimen collection occurred annually from 1996 to 2009 and from 2016 to 2020. Nearly all unsorted specimens had latitude and longitude data. Cumulative total sampling and catch profiles matched in roughly half of the years with biological samples. Between 1996 and 2022, 6,760 unsorted specimens were collected, and of these, 4,194 (62%) had age structures, and 3,843 (57% of specimens; 92% of age structures) had been aged. All unsorted specimens had lengths; of these, 4,327 (64%) were sexed, while 934 (14%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Canary Rockfish}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/canary-rockfish-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/canary-rockfish-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/canary-rockfish-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/canary-rockfish-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Redstripe Rockfish {#sec:redstripe-rockfish}
+
+\emph{Sebastes proriger} (439)\
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-proriger), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274838)
+\
+Last Research Document: @starr2021redstripe
+\
+Last Science Advisory Report: @dfo2018redstripe
+
+
+
+Redstripe Rockfish were caught mostly by bottom and midwater trawl. Catch and specimen collection occurred relatively evenly in all areas except Areas 5D and 4B, where the catch was negligible. Catch gradually declined from 2000 to 2010, increased in 2011, then declined again from 2012 to 2022. Specimen collection peaked suddenly in 1998 and 2000, then decreased quickly. Unsorted specimens were collected annually from 1996 to 2018. Sorted specimens were collected annually from 1996 to 2011 and from 2015 to 2020. Nearly all of the unsorted specimens had latitude and longitude data. Cumulative total sampling and catch profiles matched in most years with biological sampling, particularly from 2001 to 2009. Between 1996 and 2022, 32,054 unsorted specimens were collected, and of these, 12,303 (38%) had age structures, and 3,677 (11% of specimens; 30% of age structures) have been aged. All unsorted specimens had lengths; of these, 13,113 (41%) were sexed, while 709 (2%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Redstripe Rockfish}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/redstripe-rockfish-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/redstripe-rockfish-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/redstripe-rockfish-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/redstripe-rockfish-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Yellowmouth Rockfish {#sec:yellowmouth-rockfish}
+
+\emph{Sebastes reedi} (440)\
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-reedi), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274840)
+\
+Last Research Document: @starr2022yellowmouth
+\
+Last Science Advisory Report: @dfo2022yellowmouth
+\
+COSEWIC Status Report: @cosewic2010yellowmouth
+\
+COSEWIC Status: Threatened
+
+
+
+Yellowmouth Rockfish were caught mostly  by bottom and midwater trawl. Catch and specimen collection were highest in Areas 5AB. Catch remained stable from 1996 to 2005, decreased until 2008, before stabilizing again. Specimen collection peaked suddenly in 1998, decreased quickly until 2004, and then remained low. Unsorted specimens were collected annually from 1996 to 2018. Sorted specimens were collected from 1996 to 2009 and from 2016 to 2019. Nearly all of the unsorted specimens had latitude and longitude data. Cumulative total sampling and catch profiles matched in fewer than half of the years with biological sampling. Between 1996 and 2022, 12,835 unsorted specimens were collected, and of these, 7,396 (58%) had age structures, and 3,142 (24% of specimens; 42% of age structures) have been aged. All unsorted specimens had lengths; of these, 7,727 (60%) were sexed, while 913 (7%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Yellowmouth Rockfish}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/yellowmouth-rockfish-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/yellowmouth-rockfish-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/yellowmouth-rockfish-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/yellowmouth-rockfish-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Yelloweye Rockfish {#sec:yelloweye-rockfish}
+
+\emph{Sebastes ruberrimus} (442)\
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastes-ruberrimus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274844)
+\
+Last Research Documents: @cox2020YEout, @haggarty2022yelloweyeIN
+\
+Last Science Advisory Reports: @dfo2020yelloweyeinside, @dfo2020yelloweyeoutside
+\
+Species at Risk Act Management Plan Series and Last Science Responses: @dfo2020yelloweye, @dfo2023MPupdateYE, @dfo2023YErecovery
+\
+COSEWIC Status Report: @cosewic2020yelloweye
+\
+COSEWIC Status: Threatened, SARA Status: Special Concern
+
+
+
+Yelloweye Rockfish were caught mostly  by hook and line. Catch and specimen collection occurred in all areas. Catch peaked in 1998, decreased until 2004, increased until 2008, remained relatively stable until 2015, decreased again until 2018, then gradually increased until 2022. Specimen collection was highest in 1999, but variable and limited. Unsorted specimen collection was limited, occurring only in 1996, from 1998 to 2000, and in 2010. Sorted specimens were collected annually from 1996 to 2008. Roughly half of the unsorted samples had latitude and longitude data. Cumulative total sampling and catch profiles did not match. Between 1996 and 2022, 1,039 unsorted specimens were collected, and of these, 814 (78%) had age structures, and 633 (61% of specimens; 78% of age structures) have been aged. All unsorted specimens had lengths; of these, 1,005 (97%) were sexed, while 627 (60%) had weights. A lack of commercial samples is cited as a major source of uncertainty in Yelloweye Rockfish stock assessments [@cox2020YEout].
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Yelloweye Rockfish}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/yelloweye-rockfish-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/yelloweye-rockfish-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/yelloweye-rockfish-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/yelloweye-rockfish-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Shortspine Thornyhead {#sec:shortspine-thornyhead}
+
+\emph{Sebastolobus alascanus} (451)\
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastolobus-alascanus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=282740)
+\
+Last Research Document: @starr2015shortspineidiots
+\
+Last Science Advisory Report: @dfo2016shortspineidiots
+
+
+
+Shortspine Thornyhead were caught mostly by bottom trawl, and occasionally by hook and line and midwater trawl. Areas 5E and 3D had marginally higher catch. Catch trended downward from 1999 to 2022, on average. Specimen collection peaked from 1998 to 2000, then decreased suddenly. Unsorted specimens were collected annually from 1997 to 2016. Sorted specimen collection occurred from 1996 to 2006, in 2009 and 2012, and from 2016 to 2019. All of the unsorted specimens had latitude and longitude data. Cumulative total sampling profiles tended to match cumulative total catch profiles in most years with biological sampling. Between 1996 and 2022, 28,299 unsorted specimens were collected, and of these, 9,653 (34%) had age structures, but none have been aged. Challenges in ageing otoliths, as often encountered for deep-sea species and confirmed by the SCL on research specimens, led to the choice not to age commercial otoliths [@starr2015shortspineidiots; @dfo2016shortspineidiots]. All unsorted specimens had lengths; of these, 9,249 (33%) were sexed, while none had weights. The dominant length type was total length, but fork length measurements were also collected. We replaced the age frequency plot with a second length-frequency plot for fork lengths.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Shortspine Thornyhead}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/shortspine-thornyhead-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/shortspine-thornyhead-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/shortspine-thornyhead-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/shortspine-thornyhead-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Longspine Thornyhead {#sec:longspine-thornyhead}
+
+\emph{Sebastolobus altivelis} (453)\
+Order: Perciformes, Family: Sebastidae, 
+[FishBase](http://www.fishbase.org/summary/Sebastolobus-altivelis), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=282741)
+\
+Last Research Document: @haigh2005longspineidiots
+\
+Species at Risk Act Management Plan Series: @dfo2012longspineidiots
+\
+COSEWIC Status Report: @cosewic2007longspine
+\
+COSEWIC Status: Special Concern, SARA Status: Special Concern
+
+
+
+Longspine Thornyhead were caught mostly by bottom trawl. Catch and specimen collection were highest in Area 3D. Catch peaked in 1999, while specimen collection peaked in 2001; both have declined since, on average. Unsorted specimens were collected annually from 1997 to 2015 and from 2017 to 2018. Sorted specimen collection occurred from 1996 to 2018, with several large gaps from 2004 to 2015. The abundance of specimens collected in the early 2000s was due to the implementation of an exploratory fishery, requiring biological samples from commercial tows [@schnute2004thornyhead]. All unsorted specimens had latitude and longitude data. Cumulative total sampling and catch profiles matched most of the years with biological sampling, particularly from 2000 to 2012. Between 1996 and 2022, 198,013 unsorted specimens were collected, and of these, 34,488 (17%) had age structures, but none have been aged. Challenges in ageing otoliths, as often encountered for deep-sea species and confirmed by the SCL on research specimens, led to the choice not to age commercial otoliths [@starr2000longspineTH; @starr2001longspineTH]. All unsorted specimens had lengths, and of these, 29,916 (15%) were sexed, while 50 (<1%) had weights. The dominant length type was total length, but fork length measurements were also collected. We replaced the age frequency plot with a second length-frequency plot for fork lengths.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Longspine Thornyhead}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/longspine-thornyhead-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/longspine-thornyhead-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/longspine-thornyhead-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/longspine-thornyhead-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Sablefish {#sec:sablefish}
+
+\emph{Anoplopoma fimbria} (455)\
+Order: Perciformes, Family: Anoplopomatidae, 
+[FishBase](http://www.fishbase.org/summary/Anoplopoma-fimbria), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=159463)
+\
+Last Research Documents: @cox2019sablefish, @cox2023sablefish, @johnson2024sablefish
+\
+Last Science Advisory Report: @dfo2023sablefishSAR
+\
+Last Science Response: @dfo2024sablefishmpSR
+
+
+
+Sablefish were caught mostly by trap, hook, and line, and occasionally by bottom and midwater trawl. Area 5E had marginally higher catch and specimen collection. Catch peaked in 1999 and 2005; after a low point in 2014, catch gradually increased until 2022. Specimen collection peaked in 1999, then decreased suddenly. Unsorted specimens were collected annually over the 27-year time period. Sorted specimen collection was inconsistent from 1996 to 2020, lacking many years of data from 2003 to 2015. Roughly half of the unsorted samples had latitude and longitude data. Cumulative total sampling and catch profiles matched in most of the years with biological sampling. Between 1996 and 2022, 56,907 unsorted specimens were collected, and of these, 38,792 (68%) had age structures, and 8,895 (16% of specimens; 23% of age structures) have been aged. All unsorted specimens had lengths; of these, 46,193 (81%) were sexed, while 33,368 (59%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Sablefish}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/sablefish-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/sablefish-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/sablefish-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/sablefish-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Lingcod {#sec:lingcod}
+
+\emph{Ophiodon elongatus} (467)\
+Order: Perciformes, Family: Hexagrammidae, 
+[FishBase](http://www.fishbase.org/summary/Ophiodon-elongatus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=240745)
+\
+Last Research Documents: @king2011lingOutside, @holt2016lingSOG
+\
+Last Science Advisory Reports: @dfo2011lingOutside, @dfo2015lingSOG
+
+
+
+Lingcod were caught mostly by bottom trawl, hook and line, and occasionally by midwater trawl. The catch was slightly higher in Areas 5AB and 3CD. Catch in Area 4B was low and would have only come from minor areas 12 (Queen Charlotte Strait)  and 20 (Juan de Fuca Strait) (Figure \@ref(fig:minor-area-map)) as the commercial fishery in the Strait of Georgia has been closed since 1990 [@holt2016lingSOG]. Catch from the hook and line fishery remained relatively consistent from 2001 to 2022. The trawl fishery catch decreased from 2008 to 2020 but slightly increased from 2021 to 2022. Specimen collection was variable from 2000 to 2004 and remained low from 2005 onward. Unsorted specimen collection occurred only in 1996 and 1998--2004. Sorted specimens were collected annually from 1996 to 2010. Nearly all unsorted specimens had latitude and longitude data. Cumulative total sampling poorly matched the cumulative total catch in all years with biological sampling. Between 1996 and 2022, 3,191 unsorted specimens were collected, and of these, 208 (7%) had age structures, and 50 (2% of specimens; 24% of age structures) have been aged. All unsorted specimens had lengths; of these, 233 (7%) were sexed, and none had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Lingcod}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/lingcod-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/lingcod-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/lingcod-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/lingcod-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Arrowtooth Flounder {#sec:arrowtooth-flounder}
+
+\emph{Atheresthes stomias} (602)\
+Order: Pleuronectiformes, Family: Pleuronectidae, 
+[FishBase](http://www.fishbase.org/summary/Atheresthes-stomias), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=279792)
+\
+Last Research Document: @grandin2017arrowtooth
+\
+Last Science Advisory Report: @dfo2023arrowtooth
+
+
+
+Arrowtooth Flounder were caught mostly by bottom trawl. The catch was marginally higher in Areas 5D, 5B, and 3D. The largest catch occurred in 2005, but the largest specimen collection occurred in 2001. Unsorted specimen collection occurred in 1996 and annually from 1998 to 2017. Sorted specimen collection occurred from 1997 to 2020, but lacked data from 2010 to 2015. Nearly all unsorted samples had latitude and longitude data. Cumulative total sampling and catch profiles matched in most of the years with biological sampling, particularly from 2001 to 2015, but excluding 2008. Between 1996 and 2022, 35,256 unsorted specimens were collected, and of these, 17,447 (50%) had age structures, and 3,098 (9% of specimens; 18% of age structures) had been aged. All unsorted specimens had lengths; of these, 18,470 (52%) were sexed, while 340 (1%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Arrowtooth Flounder}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/arrowtooth-flounder-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/arrowtooth-flounder-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/arrowtooth-flounder-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/arrowtooth-flounder-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Petrale Sole {#sec:petrale-sole}
+
+\emph{Eopsetta jordani} (607)\
+Order: Pleuronectiformes, Family: Pleuronectidae, 
+[FishBase](http://www.fishbase.org/summary/Eopsetta-jordani), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=280690)
+\
+Last Research Document: @starr2009petrale
+\
+Last Science Advisory Report: @dfo2025petrale
+
+
+
+Petrale Sole were caught mostly by bottom trawl. The catch was marginally higher in Area 3C. The catch slowly increased until 2011, slowly decreased until 2020, then increased again until 2022. Specimen collection peaked in 1999, then decreased until 2003, after which it remained low. Unsorted specimen collection occurred from 1998 to 2015, lacking data in 2000. Sorted specimen collection occurred annually from 1996 to 2009 and from 2016 to 2017. Nearly all of the unsorted samples had latitude and longitude data. Cumulative total sampling roughly matched cumulative total catch in a few years (2010--2012) with biological sampling. Between 1996 and 2022, 3,578 unsorted specimens were collected, and of these, 2,435 (68%) had age structures, and 1,186 (33% of specimens; 49% of age structures) have been aged. All unsorted specimens had lengths; of these, 2,511 (70%) were sexed, while 658 (18%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Petrale Sole}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/petrale-sole-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/petrale-sole-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/petrale-sole-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/petrale-sole-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Pacific Halibut {#sec:pacific-halibut}
+
+\emph{Hippoglossus stenolepis} (614)\
+Order: Pleuronectiformes, Family: Pleuronectidae, 
+[FishBase](http://www.fishbase.org/summary/Hippoglossus-stenolepis), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274290)
+\
+IPHC Stock Assessment: @iphc2025
+
+
+
+Pacific Halibut were caught mostly by hook and line. The catch was slightly higher in the northern areas, occurring fairly evenly across Areas 5BCDE. The catch peaked in 2006, declined until 2009, and has since remained relatively constant. Specimen collection peaked in 2002 and mostly came from discarded specimens. The bottom trawl fleet is not permitted to retain Pacific Halibut, but must measure them for quota management. Since all Halibut caught by trawl are discarded, regardless of size, we considered them as unsorted in Figures 3 (representativeness), 4 (age compositions), and 5 (length compositions). Sorted specimens were collected in 1997 and annually from 1999 to 2020, while unsorted specimen collection was limited. All specimens had latitude and longitude data. Cumulative total sampling (unsorted and bottom trawl discards) and catch profiles matched in all years with biological sampling except 1997 and 2020. Between 1996 and 2022, 399,640 specimens (unsorted and bottom trawl discards) were collected, and of these, 1 (<1%) had age structures, but none have been aged. All specimens (unsorted and bottom trawl discards) had lengths; of these, 140 (<1%) were sexed, while 399,369 (99.9%) had weights (mostly derived from a length-weight table).
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Pacific Halibut}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/pacific-halibut-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/pacific-halibut-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/pacific-halibut-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/pacific-halibut-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Southern Rock Sole {#sec:southern-rock-sole}
+
+\emph{Lepidopsetta bilineata} (621)\
+Order: Pleuronectiformes, Family: Pleuronectidae, 
+[FishBase](http://www.fishbase.org/summary/Lepidopsetta-bilineata), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=281305)
+\
+Last Research Document: @holt2016rocksole
+\
+Last Science Advisory Report: @dfo2014rocksole
+
+
+
+Southern Rock Sole were caught mostly by bottom trawl. Catch and specimen collection mainly occurred in Areas 5ABCD. Catch peaked in 2003, declined until 2008, peaked again from 2009 to 2011, then declined until 2019. Specimen collection peaked in 2000, declined until 2008, and then remained low. Unsorted specimen collection occurred from 1998 to 2014, lacking data in 2008. Sorted specimen collection occurred from 1996 to 2009 and from 2016 to 2018. Nearly all of the unsorted samples had latitude and longitude data. Cumulative total sampling and catch profiles matched during most years with biological sampling, particularly from 2002 to 2007. Between 1996 and 2022, 27,649 unsorted specimens were collected, and of these, 8,849 (32%) had age structures, and 3,469 (13% of specimens; 39% of age structures) have been aged. All unsorted specimens had lengths; of these, 8,845 (32%) were sexed, while 386 (1%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Southern Rock Sole}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/southern-rock-sole-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/southern-rock-sole-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/southern-rock-sole-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/southern-rock-sole-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## Dover Sole {#sec:dover-sole}
+
+\emph{Microstomus pacificus} (626)\
+Order: Pleuronectiformes, Family: Pleuronectidae, 
+[FishBase](http://www.fishbase.org/summary/Microstomus-pacificus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=274294)
+\
+Last Science Advisory Report: @dfo1999dover
+
+
+
+Dover Sole were caught mostly by bottom trawl. The catch and specimen collection was slightly higher in Areas 5D and 3C. The total catch peaked in 2002, decreased until 2010, peaked again in 2012, decreased until 2015, and then remained stable. The specimen collection peaked suddenly in 1998, then decreased quickly after 1999. Unsorted specimens were collected annually from 1996 to 2015. Sorted specimen collection occurred annually from 1996 to 2009 and from 2016 to 2019. Nearly all unsorted samples had latitude and longitude data. Cumulative total sampling and catch profiles matched in most years with biological samples, particularly from 1999 to 2006. Between 1996 and 2022, 19,927 unsorted specimens were collected, and of these, 8,612 (43%) had age structures, and 2,517 (13% of specimens; 29% of age structures) had been aged. All unsorted specimens had lengths; of these, 8,991 (45%) were sexed, while 709 (4%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{Dover Sole}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/dover-sole-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/dover-sole-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/dover-sole-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/dover-sole-pg-4.png}
+\end{figure}
+
+
+
+\clearpage
+
+## English Sole {#sec:english-sole}
+
+\emph{Parophrys vetulus} (628)\
+Order: Pleuronectiformes, Family: Pleuronectidae, 
+[FishBase](http://www.fishbase.org/summary/Parophrys-vetulus), 
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=254393)
+\
+Last Research Document: @starr2009english
+\
+Last Science Advisory Report: @dfo1999english5CD
+
+
+
+English Sole were caught mostly by bottom trawl. The catch and specimen collection mainly occurred in Area 5D. Catch varied year to year but gradually decreased on average since 2005. Specimen collection peaked suddenly in 1998, then decreased quickly, remaining low from 2008 onward. Area 4B had the second largest catch, but only one sample of specimens was collected. Unsorted specimens were collected annually from 1996 to 2015. Sorted specimens were collected from 1996 to 2009, in 2013, and from 2015 to 2019. Nearly all unsorted specimens had latitude and longitude data. Cumulative total sampling and catch profiles matched in most years with biological sampling, particularly from 1999 to 2005. Between 1996 and 2022, 17,955 unsorted specimens were collected, and of these, 7,234 (40%) had age structures, and 103 (<1% of specimens; 1% of age structures) had been aged. All unsorted specimens had lengths; of these, 7,196 (40%) were sexed, while 298 (2%) had weights.
+\fancyhead{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[c]{\sffamily\thepage}
+\fancyhead[CO,CE]{English Sole}
+\thispagestyle{plain}
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/english-sole-pg-1.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/english-sole-pg-2.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.8in]{figs/english-sole-pg-3.png}
+\end{figure}
+\clearpage
+\begin{figure}[b!]
+\centering\includegraphics[width=6.1in]{figs/english-sole-pg-4.png}
+\end{figure}
+
+
+

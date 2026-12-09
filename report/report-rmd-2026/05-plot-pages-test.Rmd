@@ -1,0 +1,24 @@
+\newpage
+
+## North Pacific Spiny Dogfish `r run_bookmark("pacific-spiny-dogfish", ftext(""))`
+
+*Squalus suckleyi* (44)  
+Order: Squaliformes, Family: Squalidae,
+[FishBase](http://www.fishbase.org/summary/Squalus-suckleyi),
+[WoRMS](http://www.marinespecies.org/aphia.php?p=taxdetails&id=299224)  
+Last Research Document: @galluci2011dogfish  
+Last Science Advisory Report: @dfo2010dogfish  
+COSEWIC Status Report: @cosewic2011dogfish  
+COSEWIC Status: Special Concern  
+
+```{r fig1, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/pacific-spiny-dogfish-pg-1.png")), dpi = NA)
+```
+
+\newpage
+
+```{r fig2, echo=FALSE, out.width="100%"}
+knitr::include_graphics(normalizePath(here::here("report/report-rmd-2026/figs/pacific-spiny-dogfish-pg-2.png")), dpi = NA)
+```
+
+\newpage
