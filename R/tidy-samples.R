@@ -11,7 +11,7 @@ my_tidy_samples <- function(dat,
                             ... ) {
 
   # Rename gear column
-  dat <- dat %>%
+  dat <- dat |>
     dplyr::rename(gear = gear_desc)
 
   # Assign areas (or total)
@@ -23,11 +23,11 @@ my_tidy_samples <- function(dat,
   }
 
   # Remove duplicate specimens
-  dat <- dat %>%
+  dat <- dat |>
     dplyr::distinct(specimen_id, .keep_all = TRUE)
 
   # Recode gear names
-  dat <- dat %>%
+  dat <- dat |>
     dplyr::mutate(dat,
                   gear = dplyr::recode(gear,
                                        UNKNOWN = "Unknown/trawl",
@@ -49,19 +49,18 @@ my_tidy_samples <- function(dat,
   discards <- subset(dat, sampling_desc == "DISCARDS")
   not_discards <- subset(dat, sampling_desc != "DISCARDS")
 
-  discards <- discards %>%
+  discards <- discards |>
     dplyr::mutate(gear = "Discarded")
 
   dat_discards <- dplyr::bind_rows(discards, not_discards)
 
   # Summarize specimen sample data
-  samples <- dplyr::filter(dat_discards, !is.na(species_common_name), !is.na(year)) %>%
-    dplyr::group_by(year, species_common_name, gear, area) %>%
-    dplyr::summarise(
-      specimen_count = sum(!is.na(unique(specimen_id)))
-    ) %>%
-    dplyr::ungroup() %>%
-    dplyr::arrange(species_common_name, year) %>%
+  samples <- dplyr::filter(dat_discards, !is.na(species_common_name), !is.na(year)) |>
+    dplyr::group_by(year, species_common_name, gear, area) |>
+    dplyr::summarise(specimen_count = sum(!is.na(unique(specimen_id)))
+    ) |>
+    dplyr::ungroup() |>
+    dplyr::arrange(species_common_name, year) |>
     dplyr::select(year, area, species_common_name, gear, specimen_count)
 
 
@@ -78,11 +77,10 @@ my_tidy_samples <- function(dat,
                         "Unknown/trawl",
                         "Discarded")
   relevel_gears <- gears_present[order(match(gears_present, all_gear_ordered))]
-  all_samples <- mutate(samples,
-                        gear = forcats::fct_relevel(gear, relevel_gears)
-                        )
+  all_samples <- dplyr::mutate(samples,
+                               gear = forcats::fct_relevel(gear, relevel_gears))
 
-  all_samples <- all_samples %>%
+  all_samples <- all_samples |>
     dplyr::rename(value = specimen_count)
 
   all_samples
@@ -108,14 +106,14 @@ samples_total <- function(dat, years = NULL, ...) {
 
   # Create a 'Total' area
   samples_areas <- my_tidy_samples(dat,
-                               areas = c("5E", "5D", "5C", "5B", "5A", "3D", "3C", "4B"),
-                               ...)
+                                   areas = c("5E", "5D", "5C", "5B", "5A", "3D", "3C", "4B"),
+                                   ...)
   samples_total <- my_tidy_samples(dat,
-                               areas = NULL,
-                               ...)
+                                   areas = NULL,
+                                   ...)
   samples_all <- dplyr::bind_rows(samples_total, samples_areas)
 
-  samples_all <- samples_all %>%
+  samples_all <- samples_all |>
     dplyr::mutate(area = factor(area, levels = area_levels))
 
   # Define years
@@ -124,8 +122,8 @@ samples_total <- function(dat, years = NULL, ...) {
   }
 
   # Filter by years
-  samples_all <- samples_all %>%
-    dplyr::filter(year %in% years)
+  # samples_all <- samples_all |>
+  #   dplyr::filter(year %in% years)
 
   # Fill in missing values with NA
   gear <- c("Bottom trawl",
@@ -151,13 +149,14 @@ samples_total <- function(dat, years = NULL, ...) {
                                    by = c("species_common_name", "area", "year", "gear"),
                                    keep = FALSE)
 
-  samples_all <- samples_all %>%
+  samples_all <- samples_all |>
     dplyr::arrange(area, year, gear)
 
   samples_all$area <- factor(samples_all$area, levels = area_levels)
 
-  samples_all <- samples_all %>%
-    dplyr::arrange(area)
+  samples_all <- samples_all |>
+    dplyr::arrange(area) |>
+    dplyr::mutate(value = ifelse(is.na(value), 0, value))
 
   # Return samples data frame
 

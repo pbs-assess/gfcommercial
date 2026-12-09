@@ -1,6 +1,6 @@
 # Modified from GF synopsis
 
-plot_catches <- function(dat, blank_plot = FALSE, years = NULL,
+plot_catches <- function(dat, blank_plot = FALSE, years = NULL, legend = FALSE,
                          french = FALSE, ...) {
 
   # Define years ---------------------------------------------------------------
@@ -71,7 +71,7 @@ plot_catches <- function(dat, blank_plot = FALSE, years = NULL,
                         col = "grey95"
     )
 
-  stacked_data <- dplyr::group_by(dat, area, year) %>%
+  stacked_data <- dplyr::group_by(dat, area, year) |>
     dplyr::summarise(catch = sum(value / scale_val, na.rm = FALSE))
 
   if (!is.na(unreliable[[1]])) {
@@ -116,11 +116,8 @@ plot_catches <- function(dat, blank_plot = FALSE, years = NULL,
     ggplot2::coord_cartesian(xlim = xlim + c(-0.5, 0.5), expand = FALSE) +
     ggplot2::xlab("") +
     ggplot2::ylab(ylab_gg) +
-    ggplot2::theme(legend.position = "bottom") +
     ggplot2::labs(fill = "", colour = "") +
-    ggplot2::labs(title = rosettafish::en2fr("Commercial catch", french)) +
-    # ggplot2::theme(legend.justification = c(0, 1), legend.position = c(0, 1)) +
-    ggplot2::theme(legend.background = ggplot2::element_rect(fill = "#FFFFFF99"))
+    ggplot2::labs(title = rosettafish::en2fr("Commercial catch", french))
 
 
   if (!all(dat$area == "Coastwide") && !all(dat$area == rosettafish::en2fr("Coastwide"))) {
@@ -131,11 +128,11 @@ plot_catches <- function(dat, blank_plot = FALSE, years = NULL,
     ggplot2::theme(strip.background = ggplot2::element_blank(),
                    strip.text.x = ggplot2::element_blank()
                    ) +
-  ggplot2::scale_x_continuous(breaks = seq(year_range[1]-1, year_range[2]-1, 5))
+  ggplot2::scale_x_continuous(breaks = seq(min(year_range), max(year_range), 2))
 
   max_val <- if (!blank_plot) max(stacked_data$catch, na.rm = TRUE) else 1
 
-  labs <- unique(select(dat, area))
+  labs <- unique(dplyr::select(dat, area))
 
   .mult <- 0.91 # vertical area label
 
@@ -145,24 +142,40 @@ plot_catches <- function(dat, blank_plot = FALSE, years = NULL,
                               ggplot2::aes(label = area),
                               inherit.aes = FALSE,
                               colour = "grey30",
-                              size = 3.2,
+                              size = 4.5,
                               hjust = 0
                               )
-  g <- g + ggplot2::theme(plot.title = ggplot2::element_text(size = 17),
-                          legend.justification = c(0, 1),
-                          legend.position = c(0, 0.19),
-                          legend.text = ggplot2::element_text(size = 9),
-                          legend.background = ggplot2::element_blank(),
-                          legend.direction = "horizontal",
-                          axis.title.y = ggplot2::element_text(size = 14,
-                                                               margin = ggplot2::margin(r = 8)),
-                          axis.text.x = ggplot2::element_text(size = 12),
-                          axis.text.y.left = ggplot2::element_text(size = 10),
-                          panel.spacing = ggplot2::unit(0.6, "lines"),
-                          plot.margin = ggplot2::unit(c(0.1, 0.2, -0.5, 0.1), "cm")
-                          ) +
-    ggplot2::guides(fill = ggplot2::guide_legend(nrow = 2)) +
-    ggplot2::ggtitle("Commercial catch")
+
+  if (legend) {
+    g <- g + ggplot2::theme(plot.title = ggplot2::element_text(size = 17),
+                            legend.justification = "center",
+                            legend.position = "bottom",
+                            legend.text = ggplot2::element_text(size = 10),
+                            legend.background = ggplot2::element_blank(),
+                            legend.direction = "horizontal",
+                            legend.box.just = "bottom",
+                            legend.box.margin = ggplot2::margin(0, 0, 0, 0),
+                            axis.title.y = ggplot2::element_text(size = 14,
+                                                                 margin = ggplot2::margin(r = 8)),
+                            axis.text.x = ggplot2::element_text(size = 12),
+                            axis.text.y.left = ggplot2::element_text(size = 12),
+                            panel.spacing = ggplot2::unit(0.6, "lines"),
+                            plot.margin = ggplot2::unit(c(0.1, 0.2, -0.5, 0.1), "cm")
+    ) +
+      ggplot2::guides(fill = ggplot2::guide_legend(nrow = 2)) +
+      ggplot2::ggtitle("Commercial catch")
+  } else {
+    g <- g + ggplot2::theme(plot.title = ggplot2::element_text(size = 17),
+                            legend.position = "none",
+                            axis.title.y = ggplot2::element_text(size = 14,
+                                                                 margin = ggplot2::margin(r = 8)),
+                            axis.text.x = ggplot2::element_text(size = 12),
+                            axis.text.y.left = ggplot2::element_text(size = 12),
+                            panel.spacing = ggplot2::unit(0.6, "lines"),
+                            plot.margin = ggplot2::unit(c(0.1, 0.2, -0.5, 0.1), "cm")
+    )
+      ggplot2::ggtitle("Commercial catch")
+  }
 
   g
 

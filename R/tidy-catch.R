@@ -16,28 +16,28 @@ my_tidy_catch <- function(dat,
   } else {
     dat$area <- assign_areas(dat$major_stat_area_name, areas)
     dat <- dat[!is.na(dat$area), , drop = FALSE]
-    dat <- dat %>%
+    dat <- dat |>
       dplyr::mutate(area = "Total")
   }
 
   # Summarize catch data
-  dat <- filter(dat, !is.na(species_common_name), !is.na(year)) %>%
-    group_by(year, species_common_name, gear, area) %>%
-    summarise(
+  dat <- dplyr::filter(dat, !is.na(species_common_name), !is.na(year)) |>
+    dplyr::group_by(year, species_common_name, gear, area) |>
+    dplyr::summarise(
       landed_kg = sum(landed_kg, na.rm = TRUE),
       discarded_kg = sum(discarded_kg, na.rm = TRUE),
       landed_pcs = sum(landed_pcs, na.rm = TRUE),
       discarded_pcs = sum(discarded_pcs, na.rm = TRUE)
-    ) %>%
-    ungroup() %>%
-    arrange(species_common_name, year)
+    ) |>
+    dplyr::ungroup() |>
+    dplyr::arrange(species_common_name, year)
 
   # Note that discarded_kg only includes trawl discards from 1996+ and
   # trap/hook and line discards from 2006+
 
   # Rename gear types
-  catches <- mutate(dat,
-                    gear = dplyr::recode(gear,
+  catches <- dplyr::mutate(dat,
+                           gear = dplyr::recode(gear,
                                          UNKNOWN = "Unknown/trawl",
                                          `BOTTOM TRAWL` = "Bottom trawl",
                                          `HOOK AND LINE` = "Hook and line",
@@ -46,20 +46,20 @@ my_tidy_catch <- function(dat,
                                          `TRAP` = "Trap",
                                          `UNKNOWN TRAWL` = "Unknown/trawl"
                     )
-  ) %>%
-    select(year, area, species_common_name, gear, landed_kg, discarded_kg)
+  ) |>
+    dplyr::select(year, area, species_common_name, gear, landed_kg, discarded_kg)
 
   cm <- reshape2::melt(catches,
                        id.vars = c("year", "species_common_name", "area", "gear")
   )
 
   # Rename gear for all discards as 'discarded'
-  landings <- filter(cm, variable %in% c("landed_kg"))
-  discards <- filter(cm, variable %in% c("discarded_kg"))
+  landings <- dplyr::filter(cm, variable %in% c("landed_kg"))
+  discards <- dplyr::filter(cm, variable %in% c("discarded_kg"))
   landings$gear <- as.character(landings$gear)
   discards$gear <- as.character(discards$gear)
   discards$gear <- "Discarded"
-  all_catch <- bind_rows(landings, discards)
+  all_catch <- dplyr::bind_rows(landings, discards)
 
   # Make a vector of new levels based on what is actually in the data
   # Without this, pre-filtered catch data may cause an error if some
@@ -75,13 +75,13 @@ my_tidy_catch <- function(dat,
                         "Unknown/trawl",
                         "Discarded")
   relevel_gears <- gears_present[order(match(gears_present, all_gear_ordered))]
-  all_catch <- mutate(all_catch,
+  all_catch <- dplyr::mutate(all_catch,
                       gear = forcats::fct_relevel(gear, relevel_gears)
   )
 
-  all_catch <- group_by(all_catch, year, species_common_name, area, gear) %>%
-    summarise(value = sum(value, na.rm = TRUE)) %>%
-    ungroup()
+  all_catch <- dplyr::group_by(all_catch, year, species_common_name, area, gear) |>
+    dplyr::summarise(value = sum(value, na.rm = TRUE)) |>
+    dplyr::ungroup()
 
   all_catch
 }
@@ -105,7 +105,7 @@ catch_total <- function(dat, years = NULL, ...) {
                                ...)
   catch <- dplyr::bind_rows(catch_total, catch_areas)
 
-  catch <- catch %>%
+  catch <- catch |>
     dplyr::mutate(area = factor(area, levels = area_levels))
 
   # Define years
@@ -114,7 +114,7 @@ catch_total <- function(dat, years = NULL, ...) {
   }
 
   # Filter by years
-  catch <- catch %>%
+  catch <- catch |>
     dplyr::filter(year %in% years)
 
   # Fill in missing values with NA
@@ -141,12 +141,12 @@ catch_total <- function(dat, years = NULL, ...) {
                                  by = c("species_common_name", "area", "year", "gear"),
                                  keep = FALSE)
 
-  catch_all <- catch_all %>%
+  catch_all <- catch_all |>
     dplyr::arrange(area, year, gear)
 
   catch_all$area <- factor(catch_all$area, levels = area_levels)
 
-  catch_all <- catch_all %>%
+  catch_all <- catch_all |>
     dplyr::arrange(area)
 
   # Return catch data frame ----------------------------------------------------

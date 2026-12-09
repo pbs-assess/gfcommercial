@@ -1,11 +1,6 @@
 # Plot samples by gear type
 # Modified from GF Synopsis
 
-mround <- function(x, base) {
-  base * round(x / base)
-}
-
-
 plot_samples <- function(dat,
                          blank_plot = FALSE,
                          years = NULL,
@@ -53,7 +48,7 @@ plot_samples <- function(dat,
   dat$gear <- factor(dat$gear, levels = gears)
 
   if (!blank_plot) {
-    dat <- left_join(
+    dat <- dplyr::left_join(
       expand.grid(year = seq(min(year_range), max(year_range)),
                   area = levels(as.factor(dat$area)), gear = levels(dat$gear)
                   ),
@@ -74,8 +69,8 @@ plot_samples <- function(dat,
     ggplot2::geom_vline(xintercept = seq(mround(yrs[1], 5)+0.5, yrs[2]+0.5, 5),
                         col = "grey95")
 
-  stacked_data <- group_by(dat, area, year) %>%
-    summarise(samples = sum(value / scale_val, na.rm = FALSE))
+  stacked_data <- dplyr::group_by(dat, area, year) |>
+    dplyr::summarise(samples = sum(value / scale_val, na.rm = FALSE))
 
   if (!is.na(unreliable[[1]])) {
     for (i in seq_along(unreliable)) {
@@ -117,9 +112,7 @@ plot_samples <- function(dat,
     ggplot2::coord_cartesian(xlim = year_range + c(-0.5, 0.5), expand = FALSE) +
     ggplot2::xlab("") +
     ggplot2::ylab(ylab_gg) +
-    ggplot2::theme(legend.position = "bottom") +
-    ggplot2::labs(fill = "", colour = "") +
-    ggplot2::theme(legend.background = ggplot2::element_rect(fill = "#FFFFFF99"))
+    ggplot2::labs(fill = "", colour = "")
 
 
   if (!all(dat$area == "Total")) {
@@ -131,11 +124,9 @@ plot_samples <- function(dat,
 
   g <- g +
     #ggplot2::theme(panel.spacing = ggplot2::unit(0, "lines")) +
-    ggplot2::theme(
-      strip.background = ggplot2::element_blank(),
-      strip.text.x = ggplot2::element_blank()
-    ) +
-    ggplot2::scale_x_continuous(breaks = seq(0, year_range[2], 5))+
+    ggplot2::theme(strip.background = ggplot2::element_blank(),
+                   strip.text.x = ggplot2::element_blank()) +
+    ggplot2::scale_x_continuous(breaks = seq(min(year_range), max(year_range), 2))+
     ggplot2::scale_y_continuous(limits = c(0, max(stacked_data$samples, na.rm = TRUE) * 1.05), position = "right")
 
   if (blank_plot)
@@ -145,7 +136,7 @@ plot_samples <- function(dat,
 
   max_val <- if (!blank_plot) max(gdat[[5]]$ymax) else 1
 
-  labs <- unique(select(dat, area))
+  labs <- unique(dplyr::select(dat, area))
 
   .mult <- 0.91 # vertical area label
 
@@ -155,25 +146,20 @@ plot_samples <- function(dat,
                      ggplot2::aes(label = area),
                      inherit.aes = FALSE,
                      colour = "grey30",
-                     size = 3.2,
+                     size = 4.5,
                      hjust = 0
                      )
 
   g <- g + ggplot2::theme(plot.title = ggplot2::element_text(size = 17),
-                          legend.justification = c(0, 1),
-                          legend.position = c(0, 0.19),
-                          legend.text = ggplot2::element_text(size = 9),
-                          legend.background = ggplot2::element_blank(),
-                          legend.direction = "horizontal",
+                          legend.position = "none",
                           axis.text.x = ggplot2::element_text(size = 12),
-                          axis.text.y.right = ggplot2::element_text(size = 10),
+                          axis.text.y.right = ggplot2::element_text(size = 12),
                           axis.title.y.right = ggplot2::element_text(size = 14,
                                                                      margin = ggplot2::margin(l = 8)),
                           panel.spacing = ggplot2::unit(0.6, "lines"),
-                          plot.margin = ggplot2::unit(c(0.1, 0.1, -0.5, 0.2), "cm"),
+                          plot.margin = ggplot2::unit(c(0.1, 0.3, -0.5, 0.2), "cm"),
                           axis.text.y.left = ggplot2::element_blank()
                           ) +
-    ggplot2::guides(fill = ggplot2::guide_legend(nrow = 2)) +
     ggplot2::ggtitle("Commercial specimens")
 
   g

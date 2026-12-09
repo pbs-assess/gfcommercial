@@ -27,28 +27,31 @@ tidy_commercial_counts <- function (data,
   }
 
   # Filter by years ------------------------------------------------------------
+  # and filter out recreational samples
 
-  data <- data %>%
-    dplyr::filter(year %in% years)
+  data <- data |>
+    dplyr::filter(year %in% years) |>
+    dplyr::filter(trip_sub_type_desc != "RECREATIONAL") |>
+    dplyr::filter(gear_desc != "RECREATIONAL ROD & REEL")
 
   if (nrow(data) > 0) {
 
     # Remove duplicate specimens -----------------------------------------------
 
-    data <- data %>%
+    data <- data |>
       dplyr::distinct(specimen_id, .keep_all = TRUE)
 
     # Conditionally filter by ageing method code -------------------------------
 
     if (!is.null(ageing_method_codes)) {
-      data <- data %>%
+      data <- data |>
         dplyr::filter(ageing_method %in% ageing_method_codes)
     }
 
     # Conditionally augment ----------------------------------------------------
 
     if (!"age_specimen_collected" %in% colnames(data)) {
-      data <- data %>%
+      data <- data |>
         dplyr::mutate(age_specimen_collected = NA)
     }
 
@@ -56,41 +59,38 @@ tidy_commercial_counts <- function (data,
 
     # Areas
     areas <- c("5E", "5D", "5C", "5B", "5A", "3D", "3C", "4B")
-    data_areas <- data %>%
-      dplyr::mutate(area = assign_areas(major_stat_area_name, areas)) %>%
+    data_areas <- data |>
+      dplyr::mutate(area = assign_areas(major_stat_area_name, areas)) |>
       tidyr::drop_na(area)
     # Total
-    data_total <- data_areas %>%
+    data_total <- data_areas |>
       dplyr::mutate(area = "Total")
     # Bind rows
-    data <- dplyr::bind_rows(data_areas, data_total) %>%
+    data <- dplyr::bind_rows(data_areas, data_total) |>
       dplyr::mutate(area = factor(area, levels = area_levels))
-
-    # Filter out recreational samples
-    data <- data |>
-      dplyr::filter(trip_sub_type_desc != "RECREATIONAL") |>
-      dplyr::filter(gear_desc != "RECREATIONAL ROD & REEL")
 
     # Join with fishing event data to get spatially explicit data
 
     FE_dat <- read.csv(paste0(here::here("data"), "/", "fishing_event.csv"))
 
-    FE_dat <- FE_dat %>%
+    FE_dat <- FE_dat |>
       dplyr::select(TRIP_ID, FISHING_EVENT_ID, MAJOR_STAT_AREA_CODE, MINOR_STAT_AREA_CODE, DFO_STAT_AREA_CODE, DFO_STAT_SUBAREA_CODE, # Select relevant columns
                     FE_START_LATTITUDE_DEGREE, FE_START_LATTITUDE_MINUTE, FE_START_LONGITUDE_DEGREE, FE_START_LONGITUDE_MINUTE,
-                    FE_END_LATTITUDE_DEGREE, FE_END_LATTITUDE_MINUTE, FE_END_LONGITUDE_DEGREE, FE_END_LONGITUDE_MINUTE) %>%
+                    FE_END_LATTITUDE_DEGREE, FE_END_LATTITUDE_MINUTE, FE_END_LONGITUDE_DEGREE, FE_END_LONGITUDE_MINUTE) |>
       dplyr::mutate(FE_START_LATTITUDE_MINUTE = as.numeric(FE_START_LATTITUDE_MINUTE), # Turn character variables into numeric
                     FE_START_LONGITUDE_DEGREE = as.numeric(FE_START_LONGITUDE_DEGREE),
                     FE_START_LONGITUDE_MINUTE = as.numeric(FE_START_LONGITUDE_MINUTE),
                     FE_END_LATTITUDE_DEGREE = as.numeric(FE_END_LATTITUDE_DEGREE),
                     FE_END_LATTITUDE_MINUTE = as.numeric(FE_END_LATTITUDE_MINUTE),
                     FE_END_LONGITUDE_DEGREE = as.numeric(FE_END_LONGITUDE_DEGREE),
-                    FE_END_LONGITUDE_MINUTE = as.numeric(FE_END_LONGITUDE_MINUTE)) %>%
+                    FE_END_LONGITUDE_MINUTE = as.numeric(FE_END_LONGITUDE_MINUTE)) |>
       unique()
 
     # All spatially explicit specimens must have degrees and minutes for latitude or longitude, start or finish
 
-    data <- dplyr::left_join(data, FE_dat, by = join_by(trip_id == TRIP_ID, fishing_event_id == FISHING_EVENT_ID))
+    data <- dplyr::left_join(data, FE_dat,
+                             by = dplyr::join_by(trip_id == TRIP_ID,
+                                                 fishing_event_id == FISHING_EVENT_ID))
 
     # Check that all spatial columns within each row are non-NA using dplyr
     data <- data |>
@@ -101,12 +101,12 @@ tidy_commercial_counts <- function (data,
 
 
     # Define counts ------------------------------------------------------------
-    counts <- data %>%
+    counts <- data |>
         dplyr::group_by(
           species_common_name,
           area,
           year
-        ) %>%
+        ) |>
         dplyr::summarise(
           age = sum(!is.na(age) & age > 0),
           ageing_structure = sum(
@@ -118,25 +118,25 @@ tidy_commercial_counts <- function (data,
           maturity = sum(!is.na(maturity_code) & maturity_code > 0),
           spatial = sum(spatial == 1),
           fishing_events = sum(!is.na(unique(fishing_event_id)))
-        ) %>%
-        dplyr::ungroup() %>%
+        ) |>
+        dplyr::ungroup() |>
         tidyr::pivot_longer(
           cols = age:fishing_events,
           names_to = "type",
           values_to = "n"
-        ) %>%
+        ) |>
         dplyr::mutate(
           type = factor(
             type,
             levels = c("age", "ageing_structure", "length", "weight", "maturity", "sex", "spatial", "fishing_events")
           )
-        ) %>%
+        ) |>
         dplyr::arrange(
           species_common_name,
           area,
           type,
           year
-        ) %>%
+        ) |>
         tidyr::replace_na(replace = list(n = 0))
   } else {
 
@@ -146,7 +146,7 @@ tidy_commercial_counts <- function (data,
                          year = rep(years, times = length(area_levels)*length(type)),
                          n = 0
                          )
-    counts <- counts %>%
+    counts <- counts |>
       dplyr::mutate(area = factor(area, levels = area_levels))
 
   }

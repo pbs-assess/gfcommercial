@@ -16,21 +16,21 @@ plot_commercial_counts <- function (data,
 
   # Subset for target years ----------------------------------------------------
 
-  data <- data %>%
+  data <- data |>
     dplyr::filter(year %in% years)
 
   # Define title ---------------------------------------------------------------
 
   if (sorted) {
-    title <- "Sorted commercial specimen counts"
+    title <- "Sorted specimens"
   } else if (!sorted) {
-    title <- "Unsorted commercial specimen counts"
+    title <- "Unsorted specimens"
   }
 
   # Augment data ---------------------------------------------------------------
 
-  data <- data %>%
-    dplyr::filter(year %in% years) %>%
+  data <- data |>
+    dplyr::filter(year %in% years) |>
     dplyr::mutate(
       n_plot = sqrt(n),
       n_text = ifelse(n > 10000, gfplot:::round_nice(n), round_nice(n)),
@@ -49,11 +49,11 @@ plot_commercial_counts <- function (data,
 
   # Join data and combinations -------------------------------------------------
 
-    data <- data %>%
+    data <- data |>
       dplyr::right_join(
         all,
         by = c("type", "area", "year")
-      ) %>%
+      ) |>
       dplyr::mutate(
         n_plot = ifelse(
           is.na(n_plot), NA,
@@ -62,7 +62,7 @@ plot_commercial_counts <- function (data,
             n_plot
           )
         )
-      ) %>%
+      ) |>
       dplyr::mutate(
         type = factor(
           type,
@@ -81,13 +81,13 @@ plot_commercial_counts <- function (data,
         )
       )
 
-  data <- data %>%
+  data <- data |>
     dplyr::mutate(n = as.numeric(n),
                   n = ifelse(is.na(n), 0, n))
 
-  data <- data %>%
-    dplyr::group_by(area, type) %>%
-    dplyr::mutate(type_scl = (n /(max(n)))) %>%
+  data <- data |>
+    dplyr::group_by(area, type) |>
+    dplyr::mutate(type_scl = (n /(max(n)))) |>
     dplyr::mutate(type_scl = ifelse(is.na(type_scl), NA,ifelse(type_scl == 0, NA,type_scl)))
 
   # Plot specimen counts -------------------------------------------------------
@@ -102,7 +102,6 @@ plot_commercial_counts <- function (data,
       ggplot2::scale_x_continuous(
         breaks = seq(gfplot:::round_down_even(min(years)), max(years), 2)
       ) +
-      ggplot2::scale_y_discrete(position = "left") +
       viridis::scale_fill_viridis(
         option = "D",
         end = 0.82,
@@ -118,22 +117,40 @@ plot_commercial_counts <- function (data,
       ggplot2::geom_text(
         ggplot2::aes(x = year, label = n_text),
         colour = text_colour,
-        size = 3.0,
+        size = 3.5,
         alpha = 1,
         na.rm = TRUE,
         vjust = 0.4
       ) +
       ggplot2::ggtitle(title) +
-      gfplot::theme_pbs() +
-      ggplot2::theme(
-        plot.title = ggplot2::element_text(size = 15),
+      gfplot::theme_pbs()
+
+    if (sorted) {
+      p1 <- p1 +
+        ggplot2::theme(
+          plot.title = ggplot2::element_text(size = 17),
+          axis.ticks.x = ggplot2::element_blank(),
+          axis.ticks.y = ggplot2::element_blank(),
+          axis.text.y = ggplot2::element_blank(),
+          axis.text.x = ggplot2::element_text(size = 12),
+          strip.text.y = ggplot2::element_text(angle = 0, size = 13),
+          legend.position = "none",
+          panel.spacing = ggplot2::unit(0.7, "lines"),
+          plot.margin = ggplot2::unit(c(0.1, -0.1, -0.5, 0), "cm")
+        )
+    } else if (!sorted) {
+      p1 <- p1 + ggplot2::theme(
+        plot.title = ggplot2::element_text(size = 17),
         axis.ticks.x = ggplot2::element_blank(),
         axis.ticks.y = ggplot2::element_blank(),
-        strip.text.y = ggplot2::element_text(angle = 0, size = 10),
+        axis.text.x = ggplot2::element_text(size = 12),
+        axis.text.y.left = ggplot2::element_text(size = 11),
+        strip.text.y = ggplot2::element_blank(),
         legend.position = "none",
         panel.spacing = ggplot2::unit(0.7, "lines"),
-        plot.margin = ggplot2::unit(c(0, 0, 0, 0), "cm")
+        plot.margin = ggplot2::unit(c(0.1, 0.25, -0.5, 0), "cm")
       )
+    }
 
   } else {
 
@@ -160,7 +177,7 @@ plot_commercial_counts <- function (data,
       ggplot2::geom_text(
         ggplot2::aes(x = year, label = n_text),
         colour = text_colour,
-        size = 3.0,
+        size = 3.5,
         alpha = 0.8,
         fontface = "bold",
         na.rm = TRUE,
@@ -169,31 +186,30 @@ plot_commercial_counts <- function (data,
       ggplot2::ggtitle(title) +
       gfplot::theme_pbs()
 
-      if (sorted == TRUE) {
+      if (sorted) {
       p1 <- p1 +
-        ggplot2::scale_y_discrete(position = "left") +
         ggplot2::theme(
           plot.title = ggplot2::element_text(size = 17),
           axis.ticks.x = ggplot2::element_blank(),
           axis.ticks.y = ggplot2::element_blank(),
           axis.text.y = ggplot2::element_blank(),
-          axis.text.x = ggplot2::element_text(size = 13),
-          strip.text.y = ggplot2::element_text(angle = 0, size = 17),
+          axis.text.x = ggplot2::element_text(size = 12),
+          strip.text.y = ggplot2::element_text(angle = 0, size = 13),
           legend.position = "none",
           panel.spacing = ggplot2::unit(0.7, "lines"),
-          plot.margin = ggplot2::unit(c(0, -0.1, -0.5, 0), "cm")
+          plot.margin = ggplot2::unit(c(0.1, -0.1, -0.5, 0), "cm")
         )
-      } else if (sorted == FALSE) {
+      } else if (!sorted) {
       p1 <- p1 + ggplot2::theme(
         plot.title = ggplot2::element_text(size = 17),
         axis.ticks.x = ggplot2::element_blank(),
         axis.ticks.y = ggplot2::element_blank(),
-        axis.text.x = ggplot2::element_text(size = 13),
-        axis.text.y.left = ggplot2::element_text(size = 13),
+        axis.text.x = ggplot2::element_text(size = 12),
+        axis.text.y.left = ggplot2::element_text(size = 11),
         strip.text.y = ggplot2::element_blank(),
         legend.position = "none",
         panel.spacing = ggplot2::unit(0.7, "lines"),
-        plot.margin = ggplot2::unit(c(0, 0.25, -0.5, -0.3), "cm")
+        plot.margin = ggplot2::unit(c(0.1, 0.25, -0.5, 0), "cm")
       )
       }
 
