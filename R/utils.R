@@ -44,6 +44,10 @@ round_any <- function(x, accuracy) {
   round(x / accuracy) * accuracy
 }
 
+mround <- function(x, base) {
+  base * round(x / base)
+}
+
 # Round nice - from gfplot
 round_nice <- function(x, thousands_k = TRUE) {
   #out <- round_any(x, 1)
@@ -88,16 +92,15 @@ catch_rounding <- function(value,
 
 # Adopted from gfplot
 bin_lengths <- function(dat, value, bin_size) {
-  value <- enquo(value)
-  bin_range <- dat %>%
-    select(!!value) %>%
-    pull() %>%
+  value <- rlang::enquo(value)
+  bin_range <- dat |>
+    dplyr::select(!!value) |>
+    dplyr::pull() |>
     range()
   bin_range[1] <- round_down_even(bin_range[1])
   bin_range[2] <- ceiling(bin_range[2])
   bins <- seq(min(bin_range), max(bin_range), by = bin_size)
-  mutate(dat, !!quo_name(value) :=
-           bins[findInterval(!!value, bins)] + bin_size / 2)
+  dplyr::mutate(dat, !!dplyr::quo_name(value) := bins[findInterval(!!value, bins)] + bin_size / 2)
 }
 
 # Adopted from gfplot
@@ -115,3 +118,13 @@ find_length_outliers <- function(xx) {
   else
     return(numeric(0))
 }
+
+# Inspired by gfdata (utils.R), but edited for this repo (a non-package)
+read_sql <- function(x) {
+  if (file.exists(paste0(here::here("inst", "sql", x)))) {
+    readLines(paste0(here::here("inst", "sql", x)))
+  } else {
+    stop("The sql file does not exist.")
+  }
+}
+
