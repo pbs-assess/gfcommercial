@@ -49,7 +49,7 @@ tidy_cumulative_props <- function (catch_data,
 
   # Remove unnecessary columns  ------------------------------------------------
 
-  cumulative_props <- cumulative_props %>%
+  cumulative_props <- cumulative_props |>
     dplyr::select(species_common_name,
                   area,
                   year,

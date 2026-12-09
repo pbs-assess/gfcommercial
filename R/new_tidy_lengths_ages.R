@@ -28,7 +28,7 @@ if (total == FALSE) {
 
   lengths_sex$area <- factor(lengths_sex$area, levels = area_levels)
 
-  lengths_sex <- lengths_sex %>%
+  lengths_sex <- lengths_sex |>
     dplyr::arrange(area)
 
   return(lengths_sex)
@@ -58,7 +58,7 @@ if (total == TRUE) {
 
   lengths_total$area <- factor(lengths_total$area, levels = area_levels)
 
-  lengths_total <- lengths_total %>%
+  lengths_total <- lengths_total |>
     dplyr::arrange(area)
 
   return(lengths_total)
@@ -95,7 +95,7 @@ tidy_ages <- function (dat,
 
   ages$area <- factor(ages$area, levels = area_levels)
 
-  ages <- ages %>%
+  ages <- ages |>
     dplyr::arrange(area)
 
   return(ages)

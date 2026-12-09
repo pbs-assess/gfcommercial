@@ -21,7 +21,7 @@ tidy_lengths_comm_raw <- function(dat,
 
   # Remove or merge unsex ------------------------------------------------------
   if (remove_unsexed) {
-    dat <- dat %>%
+    dat <- dat |>
       dplyr::filter(sex %in% c(1, 2)
       )
     dat$sex <- dplyr::case_when(
@@ -30,17 +30,17 @@ tidy_lengths_comm_raw <- function(dat,
     )
   } else {
     # Merge sexes
-    dat <- dat %>%
+    dat <- dat |>
       dplyr::mutate(sex = 2)
   }
 
   # Filter years ---------------------------------------------------------------
-  dat <- dat %>%
+  dat <- dat |>
     dplyr::filter(!is.na(year))
 
   if (is.null(years)) years <- seq(min(dat$year), max(dat$year), by = 1)
 
-  dat <- dat %>%
+  dat <- dat |>
     dplyr::filter(year >= min(years), year <= max(years))
 
   # Only plot dominant length type ---------------------------------------------
@@ -64,7 +64,7 @@ tidy_lengths_comm_raw <- function(dat,
   # -------------------------------------------
   # Filter down usability codes:
   if (!is.null(usability_codes)) {
-    dat <- dat %>%
+    dat <- dat |>
       dplyr::filter(usability_code %in% usability_codes)
   }
 
@@ -75,10 +75,10 @@ tidy_lengths_comm_raw <- function(dat,
 
   # Filter down sampling description (sorted vs unsorted, unknown excluded):
   if (sorted) {
-    dat <- dat %>%
+    dat <- dat |>
       dplyr::filter(sampling_desc == "KEEPERS" | sampling_desc == "DISCARDS")
   } else if (!sorted) {
-    dat <- dat %>%
+    dat <- dat |>
       dplyr::filter(sampling_desc == "UNSORTED")
   }
 
@@ -155,14 +155,14 @@ tidy_lengths_comm_raw <- function(dat,
     dat$area <- assign_areas(dat$major_stat_area_name, areas)
     dat <- dat[!is.na(dat$area), , drop = FALSE]
   } else {
-    dat <- dat %>%
+    dat <- dat |>
       dplyr::mutate(area = "Total")
   }
 
   # -------------------------------------------
   # Filter down data (lengths):
   if (age_length == "length") {
-    dat <- dat %>%
+    dat <- dat |>
       dplyr::filter(!is.na(length))
 
     if (nrow(dat) == 0) {
@@ -230,7 +230,7 @@ tidy_lengths_comm_raw <- function(dat,
   # -------------------------------------------
   # Retain only necessary columns:
   if (frequency_type == "raw") {
-    dat <- dat %>%
+    dat <- dat |>
       dplyr::select(species_common_name, survey_abbrev, year, sex, area, length, length_type)
   }
 
@@ -240,29 +240,29 @@ tidy_lengths_comm_raw <- function(dat,
   # -------------------------------------------
   # Raw (commercial or survey):
   if (age_length == "length" && frequency_type == "raw") {
-    freq <- dat %>%
-      dplyr::do(bin_lengths(dat, value = length, bin_size = bin_size)) %>%
-      dplyr::rename(length_bin = length) %>%
-      dplyr::group_by(species_common_name, year, length_type, length_bin, sex, survey_abbrev, area) %>%
-      dplyr::summarise(n = n()) %>%
-      dplyr::group_by(year, survey_abbrev) %>%
-      dplyr::mutate(proportion = n / sum(n)) %>%
-      dplyr::select(-n) %>%
+    freq <- dat |>
+      dplyr::do(bin_lengths(dat, value = length, bin_size = bin_size)) |>
+      dplyr::rename(length_bin = length) |>
+      dplyr::group_by(species_common_name, year, length_type, length_bin, sex, survey_abbrev, area) |>
+      dplyr::summarise(n = dplyr::n()) |>
+      dplyr::group_by(year, survey_abbrev) |>
+      dplyr::mutate(proportion = n / sum(n)) |>
+      dplyr::select(-n) |>
       dplyr::ungroup()
   }
 
   # -------------------------------------------
   # Join in the counts for labels:
   if (age_length == "length") { # also by year
-    counts <- dat %>%
-      dplyr::group_by(year, species_common_name, survey_abbrev, area) %>%
-      dplyr::summarise(total = n()) %>%
+    counts <- dat |>
+      dplyr::group_by(year, species_common_name, survey_abbrev, area) |>
+      dplyr::summarise(total = dplyr::n()) |>
       dplyr::ungroup()
 
     freq <- dplyr::left_join(freq, counts,
                              by = c("species_common_name", "year", "survey_abbrev", "area"))
 
-    freq <- freq %>%
+    freq <- freq |>
       dplyr::select(species_common_name, survey_abbrev, length_type, year, area, sex,
                     length_bin, proportion, total)
   }
@@ -286,10 +286,10 @@ tidy_lengths_comm_raw <- function(dat,
                                       "length_type", "year", "sex", "area"),
                                 keep = FALSE)
 
-      join <- join %>%
+      join <- join |>
         dplyr::select(-sex)
 
-      lengths <- join %>%
+      lengths <- join |>
         dplyr::arrange(species_common_name, survey_abbrev, area, year)
 
       # Sexed and unsexed totaled
@@ -308,10 +308,10 @@ tidy_lengths_comm_raw <- function(dat,
                                         "length_type", "year", "sex", "area"),
                                  keep = FALSE)
 
-    join <- join %>%
+    join <- join |>
       dplyr::select(-sex)
 
-    lengths <- join %>%
+    lengths <- join |>
       dplyr::arrange(species_common_name, survey_abbrev, area, year)
 
     }
@@ -334,7 +334,7 @@ tidy_lengths_comm_raw <- function(dat,
                                 by = c("species_common_name", "survey_abbrev",
                                        "length_type", "year", "sex", "area"),
                                 keep = FALSE)
-      lengths <- join %>%
+      lengths <- join |>
         dplyr::arrange(species_common_name, survey_abbrev, area, year, sex)
 
       # Sexed ONLY totaled
@@ -352,7 +352,7 @@ tidy_lengths_comm_raw <- function(dat,
                                 by = c("species_common_name", "survey_abbrev",
                                        "length_type", "year", "sex", "area"),
                                 keep = FALSE)
-      lengths <- join %>%
+      lengths <- join |>
         dplyr::arrange(species_common_name, survey_abbrev, area, year, sex)
 
     }
@@ -381,7 +381,7 @@ tidy_ages_comm_raw <- function(dat,
   spp <- unique(dat$species_common_name)
 
   if (remove_unsexed) {
-    dat <- dat %>%
+    dat <- dat |>
       dplyr::filter(sex %in% c(1, 2))
   }
 
@@ -390,18 +390,18 @@ tidy_ages_comm_raw <- function(dat,
     dat$sex == 2 ~ "F"
   )
 
-  dat <- dat %>%
+  dat <- dat |>
     dplyr::filter(!is.na(year))
 
   if (is.null(years)) years <- seq(min(dat$year), max(dat$year), by = 1)
 
-  dat <- dat %>%
+  dat <- dat |>
     dplyr::filter(year >= min(years), year <= max(years))
 
   # -------------------------------------------
   # Filter down usability codes:
   if (!is.null(usability_codes)) {
-    dat <- dat %>%
+    dat <- dat |>
       dplyr::filter(usability_code %in% usability_codes)
   }
 
@@ -412,10 +412,10 @@ tidy_ages_comm_raw <- function(dat,
 
   # Filter down sampling description (sorted vs unsorted, unknown excluded):
   if (sorted) {
-    dat <- dat %>%
+    dat <- dat |>
       dplyr::filter(sampling_desc == "KEEPERS" | sampling_desc == "DISCARDS")
   } else if (!sorted) {
-    dat <- dat %>%
+    dat <- dat |>
       dplyr::filter(sampling_desc == "UNSORTED")
   }
 
@@ -459,7 +459,7 @@ tidy_ages_comm_raw <- function(dat,
     dat$area <- assign_areas(dat$major_stat_area_name, areas)
     dat <- dat[!is.na(dat$area), , drop = FALSE]
   } else {
-    dat <- dat %>%
+    dat <- dat |>
       dplyr::mutate(area = "Total")
   }
 
@@ -467,7 +467,7 @@ tidy_ages_comm_raw <- function(dat,
   # Filter down data (ages):
   if (age_length == "age") {
 
-    dat <- dat %>%
+    dat <- dat |>
       dplyr::filter(!is.na(age))
 
     # If no data, create a blank data frame
@@ -507,7 +507,7 @@ tidy_ages_comm_raw <- function(dat,
   # -------------------------------------------
   # Retain only necessary columns:
   if (frequency_type == "raw") {
-    dat <- dat %>%
+    dat <- dat |>
       dplyr::select(species_common_name, survey_abbrev, area, year, sex, age)
   }
 
@@ -517,23 +517,23 @@ tidy_ages_comm_raw <- function(dat,
   # -------------------------------------------
   # Raw (commercial or survey):
   if (age_length == "age" && frequency_type == "raw") {
-    freq <- dat %>%
-      dplyr::group_by(species_common_name, area, year, age, sex, survey_abbrev) %>%
-      dplyr::summarise(n = n()) %>%
-      dplyr::group_by(year, survey_abbrev) %>%
-      dplyr::mutate(proportion = n / sum(n)) %>%
-      dplyr::group_by(survey_abbrev) %>%
-      dplyr::mutate(proportion = proportion / max(proportion)) %>%
-      dplyr::select(-n) %>%
+    freq <- dat |>
+      dplyr::group_by(species_common_name, area, year, age, sex, survey_abbrev) |>
+      dplyr::summarise(n = dplyr::n()) |>
+      dplyr::group_by(year, survey_abbrev) |>
+      dplyr::mutate(proportion = n / sum(n)) |>
+      dplyr::group_by(survey_abbrev) |>
+      dplyr::mutate(proportion = proportion / max(proportion)) |>
+      dplyr::select(-n) |>
       dplyr::ungroup()
   }
 
   # -------------------------------------------
   # Join in the counts for labels:
   if (age_length == "age") {
-    counts <- dat %>%
-      dplyr::group_by(year, species_common_name, survey_abbrev, area) %>%
-      dplyr::summarise(total = n()) %>%
+    counts <- dat |>
+      dplyr::group_by(year, species_common_name, survey_abbrev, area) |>
+      dplyr::summarise(total = dplyr::n()) |>
       dplyr::ungroup()
 
     freq <- dplyr::left_join(freq, counts,
@@ -559,7 +559,7 @@ tidy_ages_comm_raw <- function(dat,
                               by = c("species_common_name", "survey_abbrev",
                                      "year", "sex", "area"),
                               keep = FALSE)
-    ages <- join %>%
+    ages <- join |>
       dplyr::arrange(species_common_name, survey_abbrev, area, year, sex)
 
     # For totals
@@ -576,7 +576,7 @@ tidy_ages_comm_raw <- function(dat,
                               by = c("species_common_name", "survey_abbrev",
                                      "year", "sex", "area"),
                               keep = FALSE)
-    ages <- join %>%
+    ages <- join |>
       dplyr::arrange(species_common_name, survey_abbrev, area, year, sex)
 
   }

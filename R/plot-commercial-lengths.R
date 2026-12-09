@@ -38,49 +38,49 @@ plot_commercial_lengths <- function (dat,
   # Define counts --------------------------------------------------------------
 
   #counts <- subset(dat, dat$sex == "Total")
-  counts <- totals %>%
-    dplyr::select(survey_abbrev, year, total, area) %>%
+  counts <- totals |>
+    dplyr::select(survey_abbrev, year, total, area) |>
     unique()
 
-  counts_sorted <- sorted %>%
-    dplyr::select(survey_abbrev, year, total, area) %>%
+  counts_sorted <- sorted |>
+    dplyr::select(survey_abbrev, year, total, area) |>
     unique()
 
   # Scale each maximum proportion to one ---------------------------------------
 
-  dat <- dat %>%
-    dplyr::group_by(year, area) %>%
-    dplyr::mutate(new_proportion = proportion / max(proportion, na.rm = FALSE)) %>%
+  dat <- dat |>
+    dplyr::group_by(year, area) |>
+    dplyr::mutate(new_proportion = proportion / max(proportion, na.rm = FALSE)) |>
     dplyr::ungroup()
 
-  totals <- totals %>%
-    dplyr::group_by(year, area) %>%
-    dplyr::mutate(new_proportion = proportion / max(proportion, na.rm = FALSE)) %>%
+  totals <- totals |>
+    dplyr::group_by(year, area) |>
+    dplyr::mutate(new_proportion = proportion / max(proportion, na.rm = FALSE)) |>
     dplyr::ungroup()
 
   dat$sex <- factor(dat$sex, levels = rev(sort(unique(dat$sex)))) # to get F bars shaded on top
-  dat <- arrange(dat, year, survey_abbrev, sex)
+  dat <- dplyr::arrange(dat, year, survey_abbrev, sex)
 
 
-  totals <- totals %>%
-    dplyr::group_by(year, area) %>%
+  totals <- totals |>
+    dplyr::group_by(year, area) |>
     # add rows for length_bin-1 and length_bin+1
     tidyr::complete(length_bin = c(min(length_bin)-1, length_bin, max(length_bin)+1),
                     fill = list(proportion = 0, new_proportion = 0),
                     explicit = FALSE
-    ) %>%
+    ) |>
     # fill the missing values with 0
     # tidyr::replace_na(list(proportion = 0, new_proportion = 0)
-    # ) %>%
+    # ) |>
     dplyr::mutate(species_common_name = unique(na.omit(species_common_name)),
                   survey_abbrev = unique(na.omit(survey_abbrev)),
                   sex = unique(na.omit(sex))
-    ) %>%
+    ) |>
     dplyr::ungroup()
 
   totals$sex <- factor(totals$sex, levels = sex_levels)
 
-  totals <- totals %>%
+  totals <- totals |>
     dplyr::arrange(area, year, sex)
 
   # Assemble plot --------------------------------------------------------------
@@ -89,7 +89,7 @@ plot_commercial_lengths <- function (dat,
   ) +
     ggplot2::geom_col(
       width = bin_size,
-      ggplot2::aes(colour = sex, fill = sex),
+      ggplot2::aes(fill = sex),
       linewidth = 0,
       alpha = 0.5,
       position = ggplot2::position_identity()
@@ -127,12 +127,12 @@ plot_commercial_lengths <- function (dat,
                                         "Length frequencies (unsorted) - ")
                                  , l_title)) +
     ggplot2::theme(
-      plot.title = ggplot2::element_text(size = 17, vjust = -2.5),
+      plot.title = ggplot2::element_text(size = 17, vjust = -2.2),
       axis.title = ggplot2::element_text(size = 14),
       axis.text.x.bottom = ggplot2::element_text(size = 11),
       axis.text.y.left = ggplot2::element_blank(),
-      strip.text.x = ggplot2::element_text(size = 12, vjust = -0.8),
-      strip.text.y = ggplot2::element_text(size = 10),
+      strip.text.x = ggplot2::element_text(size = 13, vjust = -0.8),
+      strip.text.y = ggplot2::element_text(size = 13),
       axis.ticks.y = ggplot2::element_blank(),
       panel.grid.major.x = ggplot2::element_line(colour = "grey93"),
       panel.spacing = grid::unit(-0.06, "lines"),

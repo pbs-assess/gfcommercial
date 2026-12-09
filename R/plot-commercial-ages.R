@@ -4,7 +4,6 @@ plot_commercial_ages <- function (data,
                                   max_size = 5,
                                   sex_gap = 0.2,
                                   sex = c("M", "F"),
-                                  year_increment = 4,
                                   ylab = "Age (years)",
                                   year_range = NULL,
                                   line_col = c("M" = "#33A02C", "F" = "#B23AEE", "sorted" = "grey60"),
@@ -34,11 +33,11 @@ plot_commercial_ages <- function (data,
 
   if (sex == "M") {
     data_sorted <- subset(data_sorted, sex == "M")
-    data_sorted <- data_sorted %>%
+    data_sorted <- data_sorted |>
       dplyr::mutate(sex = "sorted")
   } else if (sex =="F") {
     data_sorted <- subset(data_sorted, sex == "F")
-    data_sorted <- data_sorted %>%
+    data_sorted <- data_sorted |>
       dplyr::mutate(sex = "sorted")
   }
 
@@ -52,7 +51,7 @@ plot_commercial_ages <- function (data,
   # Jitter sexes ---------------------------------------------------------------
 
   if (sex == "M") {
-    data <- data %>%
+    data <- data |>
       dplyr::mutate(
         year_jitter = ifelse(
           sex == "M",
@@ -61,7 +60,7 @@ plot_commercial_ages <- function (data,
         )
       )
   } else if (sex == "F") {
-    data <- data %>%
+    data <- data |>
       dplyr::mutate(
         year_jitter = ifelse(
           sex == "F",
@@ -71,7 +70,7 @@ plot_commercial_ages <- function (data,
       )
   }
 
-  data <- data %>%
+  data <- data |>
     dplyr::arrange(area, year_jitter, sex)
 
 
@@ -85,7 +84,7 @@ plot_commercial_ages <- function (data,
 
   years <- seq(min(year_range), max(year_range))
 
-  data <- data %>%
+  data <- data |>
     dplyr::filter(year %in% years)
 
   # Define age range and accommodate empty plot --------------------------------
@@ -101,8 +100,8 @@ plot_commercial_ages <- function (data,
 
   if (unique(data$species_common_name == "arrowtooth flounder")) {
 
-    data <- data %>%
-      dplyr::mutate(age = dplyr::coalesce(age, 0)) %>%
+    data <- data |>
+      dplyr::mutate(age = dplyr::coalesce(age, 0)) |>
       dplyr::filter(age < 30, na.rm = TRUE)
 
     age_max <- max(data$age, na.rm = TRUE)
@@ -125,11 +124,7 @@ plot_commercial_ages <- function (data,
     ) +
     ggplot2::facet_grid(cols = ggplot2::vars(as.factor(area))) +
     ggplot2::scale_x_continuous(
-      breaks = seq(
-        gfplot:::round_down_even(min(year_range)),
-        max(year_range),
-        year_increment
-      )
+      breaks = seq(gfplot:::round_down_even(min(years)), max(years), 2)
     ) +
     ggplot2::geom_vline(
       xintercept = seq(year_range[1], year_range[2], 1),
@@ -150,10 +145,11 @@ plot_commercial_ages <- function (data,
     ggplot2::ylab(ylab) +
     gfplot::theme_pbs() +
     ggplot2::theme(
-      plot.title = ggplot2::element_text(size = 17, vjust = -3),
+      plot.title = ggplot2::element_text(size = 17, vjust = -2.2),
       axis.title.y = ggplot2::element_text(size = 14),
       axis.text.x = ggplot2::element_text(size = 11, angle = 90, hjust = 1, vjust = 0.5),
-      strip.text.x = ggplot2::element_text(size = 12, vjust = -0.8),
+      axis.text.y = ggplot2::element_text(size = 11),
+      strip.text.x = ggplot2::element_text(size = 13, vjust = -0.8),
       legend.position = "none",
       panel.spacing = grid::unit(-0.1, "lines")
     )
