@@ -4,14 +4,14 @@
 
 # Function to pull updated data on each species from server --------------------
 
-pull_data <- function (update_data = TRUE,
-                       d,
+pull_data <- function (update_data = NULL,
+                       species,
                        filenames,
                        ...) {
 
   if (update_data){
-    for (i in seq_along(d$species_common_name)) {
-      .s <- d$species_common_name[i]
+    for (i in seq_along(species$species_common_name)) {
+      .s <- species$species_common_name[i]
       cat(.s, "\n")
       d <- list()
       d[["commercial_samples"]] <- # pull commercial specimen data

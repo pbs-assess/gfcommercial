@@ -3,7 +3,7 @@
 # Things to update below prior to running this script:
 # - [ ] check and complete the use instructions in the README.md file
 # - [ ] set 'build_dir' as the new report folder (line 18)
-# - [ ] set 'update_data' and 'update_cache' to 'TRUE' if data needs updated (lines 22-23)
+# - [ ] set 'update_data' to 'TRUE' if data needs updated (lines 22-23)
 # - [ ] update 'plot_years' to the desired years to be included in the report (line 24)
 # - [ ] update 'report/COSEWIC-species.csv' if the status of any species has changed
 # - [ ] update 'report/spp-refs.csv' for new CSAS or SARA/COSEWIC reports
@@ -20,7 +20,6 @@ fig_store_dir <- here::here(paste0(build_dir), "figs")
 
 # Set variables
 update_data <- FALSE
-update_cache <- FALSE
 plot_years <- 2022:2026
 fig_ext <- ".png"
 fig_units <- "mm"
@@ -44,14 +43,13 @@ filenames <- file.path(data_cache_path, paste0(spp$spp_w_hyphens, ".rds"))
 
 # Last pull: 2026-Oct-22, for a 2022--2026 report
 
-# Update data cache
-# Contains commercial specimen and catch for each species
+# Update data cache (requires database authorization!)
+# Contains commercial specimen and catch data for each species
 # Not saved on the repository - must run to before making plot pages
-if (update_cache) {
-  pull_data(update_data,
-            spp,
-            filenames)
-}
+# Make sure gfdata package is up to date! See R/pull-data.R if authorization issues persist
+pull_data(update_data,
+          spp,
+          filenames)
 
 # Update fishing event data (for spatial info)
 get_FE_dat(update_data,
